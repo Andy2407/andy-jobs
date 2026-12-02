@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T14:36:03.140522+01:00",
-  "duration_s": 987.183981,
+  "generated_at": "2026-12-02T16:40:29.330534+01:00",
+  "duration_s": 1057.288394,
   "stats": {
-    "raw": 14636,
-    "filtered": 589,
-    "verified": 399,
+    "raw": 14671,
+    "filtered": 594,
+    "verified": 397,
     "by_category": {
       "pm": 229,
-      "auto": 132,
+      "auto": 130,
       "ki": 20,
       "pharma": 13,
       "other": 5
@@ -73,22 +73,22 @@
     ],
     "source_yield": {
       "Akkodis": 97,
-      "arbeitnow": 4020,
+      "arbeitnow": 4012,
       "Personio": 405,
       "Greenhouse": 2326,
       "Lever": 32,
       "Ashby": 257,
       "Workable": 10,
-      "Recruitee": 14,
-      "SmartRecruiters": 1586,
-      "Bundesagentur (API)": 1424,
+      "Recruitee": 15,
+      "SmartRecruiters": 1595,
+      "Bundesagentur (API)": 1421,
       "StepStone": 791,
       "sz-jobs.de": 64,
-      "kimeta.de": 89,
-      "LinkedIn (anonymous)": 383,
+      "kimeta.de": 84,
+      "LinkedIn (anonymous)": 301,
       "RemoteOK": 100,
       "Remotive": 16,
-      "WeWorkRemotely": 577,
+      "WeWorkRemotely": 583,
       "EDAG-Karriere": 0,
       "Cognizant-Mobility": 0,
       "SII Group": 0,
@@ -97,24 +97,24 @@
       "MTU Aero Engines": 0,
       "FEV": 14,
       "SÜSS MicroTec": 27,
-      "MAN Truck & Bus": 93,
+      "MAN Truck & Bus": 94,
       "Webasto": 27,
       "Knorr-Bremse": 69,
       "Silver Atena": 20,
       "Carl Zeiss Meditec": 30,
       "KUKA": 28,
       "W. L. Gore": 12,
-      "Giesecke+Devrient": 43,
+      "Giesecke+Devrient": 45,
       "KraussMaffei": 16,
       "ams OSRAM": 4,
       "Infineon": 10,
-      "Allianz": 59,
+      "Allianz": 58,
       "Avature (Rohde & Schwarz)": 0,
       "NEURA Robotics": 175,
-      "Xing": 951,
-      "talent.com": 109,
+      "Xing": 953,
+      "talent.com": 108,
       "germantechjobs": 13,
-      "BMW Group": 271,
+      "BMW Group": 270,
       "Bertrandt": 67,
       "Capgemini Engineering": 51,
       "Schaeffler": 1,
@@ -123,11 +123,11 @@
       "Valeo": 3,
       "ARRK Engineering": 5,
       "Yourfirm": 75,
-      "remotely.de": 0,
+      "remotely.de": 150,
       "stellenanzeigen.de": 11,
       "jobware.de": 175,
       "ingenieur.de (VDI)": 2,
-      "adzuna.de": 80,
+      "adzuna.de": 45,
       "PW-Firmen (Apple/Siemens/Brose/IAV/ALTEN…)": 0
     },
     "dead_sources": [
@@ -138,8 +138,7 @@
       "MTU Aero Engines",
       "PW-Firmen (Apple/Siemens/Brose/IAV/ALTEN…)",
       "Rodenstock",
-      "SII Group",
-      "remotely.de"
+      "SII Group"
     ],
     "dead_sources_grund": {
       "Avature (Rohde & Schwarz)": "unbekannt, pruefen",
@@ -149,33 +148,20 @@
       "MTU Aero Engines": "Workday-Tenant mtu antwortet 422, Portal umgezogen, neue Adresse offen",
       "PW-Firmen (Apple/Siemens/Brose/IAV/ALTEN…)": "Playwright-Seiten liefern 0; je Firma ATS-Schnittstelle offen",
       "Rodenstock": "Karriereseite 404, kein Greenhouse/SmartRecruiters, neues Portal offen",
-      "SII Group": "SII-Website liefert 526 (Zertifikatsfehler beim Anbieter), SmartRecruiters leer",
-      "remotely.de": "unbekannt, pruefen"
+      "SII Group": "SII-Website liefert 526 (Zertifikatsfehler beim Anbieter), SmartRecruiters leer"
     },
     "volltext": {
-      "jobware": {
-        "n": 30,
-        "api": 0,
-        "seite": 30,
-        "ohne": 0
-      },
-      "bundesagentur": {
+      "xing": {
         "n": 87,
-        "api": 84,
-        "seite": 2,
-        "ohne": 1
+        "api": 0,
+        "seite": 70,
+        "ohne": 17
       },
       "linkedin": {
-        "n": 9,
+        "n": 7,
         "api": 0,
-        "seite": 9,
+        "seite": 7,
         "ohne": 0
-      },
-      "xing": {
-        "n": 84,
-        "api": 0,
-        "seite": 67,
-        "ohne": 17
       },
       "stepstone": {
         "n": 60,
@@ -183,22 +169,28 @@
         "seite": 60,
         "ohne": 0
       },
-      "stellenanzeigen": {
-        "n": 4,
-        "api": 0,
-        "seite": 4,
-        "ohne": 0
+      "bundesagentur": {
+        "n": 91,
+        "api": 87,
+        "seite": 3,
+        "ohne": 1
       },
-      "personio": {
-        "n": 15,
-        "api": 13,
-        "seite": 2,
+      "jobware": {
+        "n": 25,
+        "api": 0,
+        "seite": 25,
         "ohne": 0
       },
       "neura": {
         "n": 12,
         "api": 0,
         "seite": 12,
+        "ohne": 0
+      },
+      "personio": {
+        "n": 15,
+        "api": 13,
+        "seite": 2,
         "ohne": 0
       },
       "arbeitnow": {
@@ -217,6 +209,12 @@
         "n": 6,
         "api": 6,
         "seite": 0,
+        "ohne": 0
+      },
+      "stellenanzeigen": {
+        "n": 2,
+        "api": 0,
+        "seite": 2,
         "ohne": 0
       },
       "workday": {
@@ -956,18 +954,18 @@
         "live": true
       }
     ],
-    "geprueft_am": "2026-12-02T14:52:53"
+    "geprueft_am": "2026-12-02T16:58:30"
   },
   "jobs": [
     {
-      "source": "jobware",
-      "url": "https://www.jobware.de/job/technischer-projektmanager-m-w-d-sonderanfertigungen-and-produktentwicklung-064774535",
+      "source": "xing",
+      "url": "https://www.xing.com/jobs/muenchen-technischer-projektmanager-sonderanfertigungen-produktentwicklung-158766515",
       "title": "Technischer Projektmanager (m/w/d) Sonderanfertigungen & Produktentwicklung",
       "company": "Triebenbacher Betriebsgesellschaft mbH",
-      "location": "Kirchheim bei München (DE)",
-      "description": "",
+      "location": "München",
+      "description": "Werde Teil der SOMMER Group! Technischer Projektmanager (m/w/d) Sonderanfertigungen & Produktentwicklung in Kirchheim bei München Als Vollsortimenter bietet Triebenbacher eine umfangreiche Produktvielfalt. Unser Serviceangebot reicht von der Bereitstellung einzelner Systemkomponenten bis hin zu individuell projektierten Sonderanfertigungen. Mit 7 Außendienstberatern in Deutschland, Österreich, Schweiz und Südtirol sowie internationalen Partnern, steht Triebenbacher global als Marke für Fachkompetenz - zu einem ausgezeichneten Preis-/ Leistungsverhältnis. 2020 wurde Triebenbacher Teil der SOMME",
       "remote": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 75,
       "score_reasons": [
@@ -979,78 +977,45 @@
       "category": "pm",
       "alt_sources": [
         {
-          "source": "xing",
-          "url": "https://www.xing.com/jobs/muenchen-technischer-projektmanager-sonderanfertigungen-produktentwicklung-158766515"
+          "source": "jobware",
+          "url": "https://www.jobware.de/job/technischer-projektmanager-m-w-d-sonderanfertigungen-and-produktentwicklung-064774535"
         }
       ],
+      "portal_url": "https://www.xing.com/jobs/muenchen-technischer-projektmanager-sonderanfertigungen-produktentwicklung-158766515",
+      "link_chain": [
+        "https://www.xing.com/jobs/muenchen-technischer-projektmanager-sonderanfertigungen-produktentwicklung-158766515"
+      ],
       "final_link": true,
+      "final_link_note": "xing-direktbewerbung",
       "verified": true,
       "verify_status": "ok",
-      "kennziffer": "18305-k60395.1383-S",
+      "address_street": "Am Werbering 3",
+      "address_city": "85551 München",
+      "clean_company": "Triebenbacher Betriebsgesellschaft mbH",
       "jd_quelle": "seite",
-      "jd_len": 8034,
-      "fit": 73,
+      "jd_len": 3656,
+      "fit": 61,
       "fit_reasons": [
         "🎯 Rolle: Technisches PM (+30)",
-        "🔧 Fachgebiet: Robotik/Mechatronik, Konstruktion/CAD, Aenderungs-/Freigabemanagement, KI/Automatisierung (+18)",
-        "📍 München/Umland (+15)",
-        "✅ Kernrolle + Fachgebiet passen zusammen (+10)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "bundesagentur",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003975909-S",
-      "title": "Senior Project Manager / Programm Lead (w/m/d)",
-      "company": "TÜV SÜD AG",
-      "location": "München",
-      "description": "",
-      "salary": "",
-      "homeoffice": true,
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 63,
-      "score_reasons": [
-        "🎯 senior project manager (+22)",
-        "🎯 project manager (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_street": "Westendstr. 199",
-      "address_city": "80686 München",
-      "kennziffer": "10001-1003975909-S",
-      "clean_company": "TÜV SÜD AG",
-      "jd_quelle": "api:arbeitsagentur",
-      "jd_len": 5334,
-      "fit": 35,
-      "fit_reasons": [
-        "🎯 Rolle: Projektmanagement, Inhalt PMO/Process Excellence (+24)",
-        "🔧 Fachgebiet: KI/Automatisierung (+2)",
-        "⛔ Fremdgebiet: Softwarebranche (−10)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+        "🔧 Fachgebiet: Robotik/Mechatronik, Konstruktion/CAD, Aenderungs-/Freigabemanagement (+16)",
+        "📍 München/Umland (+15)"
       ],
       "fit_ko": [],
       "fit_basis": "volltext"
     },
     {
       "source": "linkedin",
-      "url": "https://de.linkedin.com/jobs/view/senior-projektmanager-m-w-d-f%C3%BCr-infrastruktur-und-migrationsprojekte-at-finanz-informatik-technologie-service-4494963971",
-      "title": "Senior Projektmanager (m/w/d) für Infrastruktur- und Migrationsprojekte",
-      "company": "Senior Projektmanager (m/w/d) für Infrastruktur- und Migrationsprojekte",
+      "url": "https://de.linkedin.com/jobs/view/senior-projektleiter-architektur-m-w-d-f%C3%BCr-neue-projekte-at-blocher-partners-4485072345",
+      "title": "Senior Projektleiter Architektur (m/w/d) für neue Projekte",
+      "company": "Senior Projektleiter Architektur (m/w/d) für neue Projekte",
       "location": "München",
       "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 63,
       "score_reasons": [
-        "🎯 senior projektmanager (+22)",
-        "🎯 projektmanager (+16)",
+        "🎯 senior projektleiter (+22)",
+        "🎯 projektleiter (+16)",
         "📍 münchen (+25)"
       ],
       "category": "pm",
@@ -1059,28 +1024,26 @@
       "verified": true,
       "verify_status": "ok-spa",
       "address_city": "München",
-      "clean_company": "Finanz Informatik Technologie Service",
+      "clean_company": "blocher partners",
       "jd_quelle": "seite",
-      "jd_len": 4013,
-      "fit": 20,
+      "jd_len": 2444,
+      "fit": 39,
       "fit_reasons": [
-        "🎯 Rolle: Projektmanagement (+18)",
-        "🔧 Fachgebiet: Hardware (+3)",
-        "⛔ Fremdgebiet: IT-Infrastruktur, Finanzen/Versicherung (−20)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+        "🎯 Rolle: Projektleitung (+18)",
+        "🔧 Fachgebiet: Robotik/Mechatronik (+6)",
+        "📍 München/Umland (+15)"
       ],
       "fit_ko": [],
       "fit_basis": "volltext"
     },
     {
       "source": "linkedin",
-      "url": "https://de.linkedin.com/jobs/view/senior-project-manager-at-blp-4495994166",
+      "url": "https://de.linkedin.com/jobs/view/senior-project-manager-at-the-green-recruitment-company-4494945148",
       "title": "Senior Project Manager",
       "company": "Senior Project Manager",
       "location": "München",
       "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 63,
       "score_reasons": [
@@ -1089,20 +1052,67 @@
         "📍 münchen (+25)"
       ],
       "category": "pm",
+      "alt_sources": [
+        {
+          "source": "linkedin",
+          "url": "https://de.linkedin.com/jobs/view/senior-project-manager-at-rider-levett-bucknall-rlb-4495819671"
+        },
+        {
+          "source": "linkedin",
+          "url": "https://de.linkedin.com/jobs/view/senior-project-manager-at-blp-4495994166"
+        }
+      ],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok-spa",
+      "address_city": "München",
+      "clean_company": "The Green Recruitment Company",
+      "jd_quelle": "seite",
+      "jd_len": 2827,
+      "fit": 0,
+      "fit_reasons": [
+        "🎯 Rolle: Projektmanagement (+18)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "⛔ Fremdgebiet: Bau/TGA/Immobilien, Finanzen/Versicherung (−20)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [
+        "Studium gefordert, nicht geöffnet",
+        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "linkedin",
+      "url": "https://de.linkedin.com/jobs/view/senior-projektleiter-m-f-d-at-linesight-4486779075",
+      "title": "Senior Projektleiter (m/f/d)",
+      "company": "Senior Projektleiter (m/f/d)",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 63,
+      "score_reasons": [
+        "🎯 senior projektleiter (+22)",
+        "🎯 projektleiter (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
       "alt_sources": [],
       "final_link": true,
       "verified": true,
       "verify_status": "ok-spa",
       "address_city": "München",
-      "clean_company": "BLP",
+      "clean_company": "Linesight",
       "jd_quelle": "seite",
-      "jd_len": 7465,
-      "fit": 19,
+      "jd_len": 3950,
+      "fit": 11,
       "fit_reasons": [
-        "🎯 Rolle: Projektmanagement, Inhalt Technisches PM (+24)",
-        "🔧 Fachgebiet: Aenderungs-/Freigabemanagement, KI/Automatisierung (+6)",
-        "⛔ Fremdgebiet: ERP/SAP/CRM, Softwarebranche (−20)",
-        "📍 München/Umland (+15)"
+        "🎯 Rolle: Projektleitung (+18)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "⛔ Fremdgebiet: Bau/TGA/Immobilien, Pharma/Klinik (−20)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
       ],
       "fit_ko": [
         "Englisch C1/verhandlungssicher gefordert (Andy B2)"
@@ -1118,7 +1128,7 @@
       "description": "null null Unser Mandant ist ein deutschlandweit tätiger Projektentwickler und Bestandshalter im Bereich Wohn- und Gewerbeimmobilien mit langfristiger Ausrichtung. Das Unternehmen konzentriert sich auf die Entwicklung, Realisierung und Bewirtschaftung hochwertiger Immobilien in urbanen Lagen. Im Fokus stehen wirtschaftlich nachhaltige Nutzungskonzepte, architektonische Qualität und eine professionelle Objekt- und Mieterbetreuung. Die Unternehmenskultur ist von Verantwortung, Verlässlichkeit und partnerschaftlicher Zusammenarbeit mit Mietern, Dienstleistern und weiteren Marktteilnehmern geprägt.",
       "salary": "",
       "homeoffice": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 63,
       "score_reasons": [
@@ -1162,7 +1172,7 @@
       "description": "",
       "salary": "",
       "homeoffice": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 63,
       "score_reasons": [
@@ -1199,51 +1209,84 @@
       "fit_basis": "volltext"
     },
     {
-      "source": "stepstone",
-      "url": "https://www.stepstone.de/stellenangebote--Senior-Projektmanager-MA-Gesundheitswesen-m-w-d-Muenchen-Oberender-AG--12816353-inline.html",
-      "title": "Senior Projektmanager - M&A / Gesundheitswesen (m/w/d)",
-      "company": "",
+      "source": "linkedin",
+      "url": "https://de.linkedin.com/jobs/view/teilprojektleiter-at-msx-international-4495193165",
+      "title": "Teilprojektleiter",
+      "company": "Teilprojektleiter",
       "location": "München",
-      "such_ort": "muenchen",
       "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
-      "score": 63,
+      "score": 61,
       "score_reasons": [
-        "🎯 senior projektmanager (+22)",
-        "🎯 projektmanager (+16)",
-        "📍 muenchen (+25)"
+        "🎯 projektleiter (+16)",
+        "🎯 teilprojektleit (+20)",
+        "📍 münchen (+25)"
       ],
       "category": "pm",
       "alt_sources": [],
       "final_link": true,
       "verified": true,
-      "verify_status": "ok-suche+cache",
-      "address_city": "80331 München",
-      "clean_company": "Oberender AG",
-      "final_link_note": "stepstone-direktbewerbung",
+      "verify_status": "ok-spa",
+      "address_city": "München",
+      "clean_company": "MSX International",
       "jd_quelle": "seite",
-      "jd_len": 4217,
-      "fit": 31,
+      "jd_len": 3450,
+      "fit": 45,
       "fit_reasons": [
-        "🎯 Rolle: Projektmanagement, Inhalt Konzeptentwicklung (+24)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "🎯 Rolle: Teilprojektleitung (+30)",
+        "🔧 Fachgebiet: Automotive/Fahrzeug (+6)",
         "📍 München/Umland (+15)"
       ],
       "fit_ko": [
-        "Studium gefordert, nicht geöffnet"
+        "Disziplinarische Führung (Andy will fachlich steuern)"
       ],
       "fit_basis": "volltext"
     },
     {
-      "source": "jobware",
-      "url": "https://www.jobware.de/job/fahrzeugfunktionsverantwortung-gesamtfahrzeug-m-w-d-065134790",
+      "source": "linkedin",
+      "url": "https://de.linkedin.com/jobs/view/teilprojektleiter-migration-m-w-d-at-mamgo-talente-%F0%9F%94%97-jobs-4497254250",
+      "title": "Teilprojektleiter Migration (m/w/d)",
+      "company": "Teilprojektleiter Migration (m/w/d)",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 61,
+      "score_reasons": [
+        "🎯 projektleiter (+16)",
+        "🎯 teilprojektleit (+20)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok-spa",
+      "address_city": "München",
+      "clean_company": "mamgo | Talente 🔗 Jobs",
+      "jd_quelle": "seite",
+      "jd_len": 3613,
+      "fit": 35,
+      "fit_reasons": [
+        "🎯 Rolle: Teilprojektleitung (+30)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "⛔ Fremdgebiet: Finanzen/Versicherung (−10)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13410-k13572.15826-S",
       "title": "Fahrzeugfunktionsverantwortung Gesamtfahrzeug (m/w/d)",
       "company": "Guldberg GmbH",
-      "location": "München (DE)",
+      "location": "München",
       "description": "",
-      "remote": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "salary": "",
+      "homeoffice": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 60,
       "score_reasons": [
@@ -1254,22 +1297,28 @@
       "category": "auto",
       "alt_sources": [
         {
-          "source": "bundesagentur",
-          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13410-k13572.15826-S"
+          "source": "xing",
+          "url": "https://www.xing.com/jobs/muenchen-fahrzeugfunktionsverantwortung-gesamtfahrzeug-157054552"
+        },
+        {
+          "source": "jobware",
+          "url": "https://www.jobware.de/job/fahrzeugfunktionsverantwortung-gesamtfahrzeug-m-w-d-065134790"
         }
       ],
       "final_link": true,
       "verified": true,
       "verify_status": "ok",
+      "address_city": "80333 München",
       "kennziffer": "13410-k13572.15826-S",
+      "clean_company": "Guldberg GmbH",
       "bewerbung": {
         "status": "gesendet",
         "stelle": "Fahrzeugfunktionsverantwortung Gesamtfahrzeug",
         "datum": "2026-08-13",
         "gleiche_stelle": true
       },
-      "jd_quelle": "seite",
-      "jd_len": 6273,
+      "jd_quelle": "api:arbeitsagentur",
+      "jd_len": 2511,
       "fit": 94,
       "fit_reasons": [
         "🎯 Rolle: Gesamtfahrzeug (+30)",
@@ -1282,13 +1331,14 @@
       "fit_basis": "volltext"
     },
     {
-      "source": "stellenanzeigen",
+      "source": "xing",
       "url": "https://recruitingapp-5365.de.umantis.com/Vacancies/1248/Application/New/1",
       "title": "Technical Project Manager (m/w/d)",
-      "company": "",
+      "company": "pro beam GmbH",
       "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "description": "Technical Project Manager (m/w/d) Gilching bei München Vollzeit ab sofort unbefristet Creating the future together: Das ist der Leitgedanke der pro-beam Gruppe. Wir sind eines der weltweit führenden Unternehmen im Bereich der Elektronenstrahltechnologie und bewegen uns – vom Schweißen bis zur additiven Fertigung – in einem komplexen technologischen Umfeld. Mit unseren Produkten und Dienstleistungen gestalten wir aktiv die Zukunft, ermöglichen sichere Flüge in den Weltraum, statten Millionen von Autos aus und sind Teil von spektakulären Großforschungsprojekten. Ihre Tätigkeiten: Sie steuern Kun",
+      "remote": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 59,
       "score_reasons": [
@@ -1303,21 +1353,21 @@
           "url": "https://www.xing.com/jobs/gilching-technical-project-manager-158953407"
         },
         {
-          "source": "xing",
-          "url": "https://www.xing.com/jobs/muenchen-technical-project-manager-158969954"
+          "source": "stellenanzeigen",
+          "url": "https://www.stellenanzeigen.de/job/technical-project-manager-m-w-d-gilching-bei-muenchen-sde-130568/"
         }
       ],
-      "portal_url": "https://www.stellenanzeigen.de/job/technical-project-manager-m-w-d-gilching-bei-muenchen-sde-130568/",
+      "portal_url": "https://www.xing.com/jobs/muenchen-technical-project-manager-158969954",
       "link_chain": [
-        "https://www.stellenanzeigen.de/job/technical-project-manager-m-w-d-gilching-bei-muenchen-sde-130568/",
+        "https://www.xing.com/jobs/muenchen-technical-project-manager-158969954",
+        "https://jobs.bnn.de/jobs/SDE-130568/Technical_Project_Manager_(m_w_d)_Gilching_bei_M%C3%BC?ModuleUrl=__F4WZF__/SagsProxy/GetJobOffer/SDE-130568&utm_source=xing.com",
         "https://api.relaxx.center/r/c3835233d89947f6acac37e2826f361a?pid=2660465&mpid=1517447&prid=1091493&tid=30",
         "https://recruitingapp-5365.de.umantis.com/Vacancies/1248/Application/New/1"
       ],
       "final_link": true,
-      "final_link_note": "apply_now_button",
+      "final_link_note": "anker",
       "verified": true,
       "verify_status": "ok",
-      "clean_company": "Technical",
       "jd_quelle": "seite",
       "jd_len": 5317,
       "fit": 49,
@@ -1331,17 +1381,17 @@
     },
     {
       "source": "linkedin",
-      "url": "https://de.linkedin.com/jobs/view/technischer-projektleiter-x-schwerpunkt-elektrotechnik-at-greenflash-4469463018",
-      "title": "Technischer Projektleiter (x) Schwerpunkt Elektrotechnik",
-      "company": "Technischer Projektleiter (x) Schwerpunkt Elektrotechnik",
+      "url": "https://de.linkedin.com/jobs/view/senior-technical-project-manager-at-pertemps-erp-part-of-network-emea-4490306727",
+      "title": "Senior Technical Project Manager",
+      "company": "Senior Technical Project Manager",
       "location": "München",
       "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 59,
       "score_reasons": [
-        "🎯 projektleiter (+16)",
-        "🎯 technischer projektleiter (+18)",
+        "🎯 project manager (+16)",
+        "🎯 technical project manager (+18)",
         "📍 münchen (+25)"
       ],
       "category": "pm",
@@ -1350,97 +1400,69 @@
       "verified": true,
       "verify_status": "ok-spa",
       "address_city": "München",
-      "clean_company": "Greenflash",
+      "clean_company": "Pertemps ERP (part of Network EMEA)",
       "jd_quelle": "seite",
-      "jd_len": 5190,
-      "fit": 45,
+      "jd_len": 2835,
+      "fit": 9,
       "fit_reasons": [
         "🎯 Rolle: Technisches PM (+30)",
         "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "⛔ Fremdgebiet: ERP/SAP/CRM, Softwarebranche (−30)",
         "📍 München/Umland (+15)"
       ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "linkedin",
-      "url": "https://de.linkedin.com/jobs/view/robotics-deployment-project-manager-robotics-deployment-packaging-and-innovation-first-deployment-execution-at-amazon-4463154213",
-      "title": "Robotics Deployment Project Manager, Robotics Deployment Packaging and Innovation - First Deployment Execution",
-      "company": "Robotics Deployment Project Manager, Robotics Deployment Packaging and Innovatio",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 57,
-      "score_reasons": [
-        "🎯 project manager (+16)",
-        "🎯 robotics (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "address_city": "München",
-      "kennziffer": "A10528489",
-      "clean_company": "Amazon",
-      "jd_quelle": "seite",
-      "jd_len": 5752,
-      "fit": 53,
-      "fit_reasons": [
-        "🎯 Rolle: Projektmanagement (+18)",
-        "🔧 Fachgebiet: Robotik/Mechatronik, Engineering (EN) (+16)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "personio:pmx",
-      "url": "https://pmx.jobs.personio.de/job/2741144?language=de",
-      "title": "Product Owner – Project Management Systems (m/w/d)",
-      "company": "pmX",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 53,
-      "score_reasons": [
-        "🎯 product owner (+12)",
-        "🎯 project management (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "address_city": "70372 Stuttgart",
-      "jd_quelle": "api:personio",
-      "jd_len": 1979,
-      "fit": 37,
-      "fit_reasons": [
-        "🎯 Rolle: Projektmanagement, Inhalt Systems Engineering (+24)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
       "fit_ko": [
+        "Branche passt nicht: ERP/SAP/CRM",
         "Englisch C1/verhandlungssicher gefordert (Andy B2)"
       ],
       "fit_basis": "volltext"
     },
     {
-      "source": "jobware",
-      "url": "https://www.jobware.de/job/project-management-officer-pmo-m-w-d-064752506",
+      "source": "linkedin",
+      "url": "https://de.linkedin.com/jobs/view/leiter-produktentwicklung-projektmanagement-v-uhf-funksysteme-m-w-d-at-rohde-schwarz-4496679458",
+      "title": "Leiter Produktentwicklung & Projektmanagement V/UHF-Funksysteme (m/w/d)",
+      "company": "Leiter Produktentwicklung & Projektmanagement V/UHF-Funksysteme (m/w/d)",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 55,
+      "score_reasons": [
+        "🎯 produktentwicklung (+16)",
+        "🎯 projektmanagement (+14)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok-spa",
+      "address_city": "München",
+      "clean_company": "Rohde &amp; Schwarz",
+      "jd_quelle": "seite",
+      "jd_len": 4786,
+      "fit": 38,
+      "fit_reasons": [
+        "🎯 Rolle: Produktentwicklung (+24)",
+        "🔧 Fachgebiet: Anforderungen, Hardware (+7)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+      ],
+      "fit_ko": [
+        "Englisch C1/verhandlungssicher gefordert (Andy B2)",
+        "Disziplinarische Führung (Andy will fachlich steuern)"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13319-898371/1_3983CS-S",
       "title": "Project Management Officer (PMO) (m/w/d)",
       "company": "Hays Professional Solutions GmbH",
-      "location": "München (DE)",
+      "location": "München",
       "description": "",
-      "remote": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "salary": "",
+      "homeoffice": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 53,
       "score_reasons": [
@@ -1451,72 +1473,37 @@
       "category": "pm",
       "alt_sources": [
         {
-          "source": "bundesagentur",
-          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13319-898371/1_3983CS-S"
+          "source": "jobware",
+          "url": "https://www.jobware.de/job/project-management-officer-pmo-m-w-d-064752506"
         }
       ],
       "final_link": true,
       "verified": true,
       "verify_status": "ok",
-      "kennziffer": "13319-898371/1",
       "jd_quelle": "seite",
-      "jd_len": 6796,
-      "fit": 55,
+      "jd_len": 1198,
+      "fit": 37,
       "fit_reasons": [
         "🎯 Rolle: PMO/Process Excellence (+22)",
-        "🔧 Fachgebiet: MedTech-Geraete, Aenderungs-/Freigabemanagement, Lieferantensteuerung, KI/Automatisierung (+14)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
         "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "linkedin",
-      "url": "https://de.linkedin.com/jobs/view/projektmanager-pmo-in-it-projekt-m-w-d-at-blu-professionals-4495292680",
-      "title": "Projektmanager / PMO in IT Projekt (m/w/d)",
-      "company": "Projektmanager / PMO in IT Projekt (m/w/d)",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 53,
-      "score_reasons": [
-        "🎯 projektmanager (+16)",
-        "🎯 pmo (+12)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "address_city": "München",
-      "clean_company": "blu Professionals",
-      "jd_quelle": "seite",
-      "jd_len": 4204,
-      "fit": 19,
-      "fit_reasons": [
-        "🎯 Rolle: PMO/Process Excellence (+22)",
-        "🔧 Fachgebiet: Robotik/Mechatronik (+6)",
-        "⛔ Fremdgebiet: IT-Infrastruktur (−10)",
-        "📍 München/Umland (+15)"
+        "ℹ️ Nur Titel lesbar, Volltext fehlt (max. 55)"
       ],
       "fit_ko": [
-        "Studium gefordert, nicht geöffnet",
-        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
+        "Anzeigenseite zeigt andere Inhalte (evtl. offline, vor Bewerbung öffnen)"
       ],
-      "fit_basis": "volltext"
+      "fit_basis": "titel"
     },
     {
-      "source": "jobware",
-      "url": "https://www.jobware.de/job/technical-project-manager-structures-and-stress-compliance-m-f-d-065230324",
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647428-7878-4401-S",
       "title": "Technical Project Manager - Structures & Stress Compliance (m/f/d)",
       "company": "Akkodis Germany Tech Experts GmbH",
-      "location": "München (DE)",
+      "location": "München",
       "description": "",
-      "remote": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "salary": "",
+      "homeoffice": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 50,
       "score_reasons": [
@@ -1528,25 +1515,31 @@
       "category": "auto",
       "alt_sources": [
         {
-          "source": "bundesagentur",
-          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-647428-7878-4401-S"
+          "source": "xing",
+          "url": "https://www.xing.com/jobs/muenchen-technical-project-manager-structures-stress-compliance-159309920"
+        },
+        {
+          "source": "jobware",
+          "url": "https://www.jobware.de/job/technical-project-manager-structures-and-stress-compliance-m-f-d-065230324"
         }
       ],
       "final_link": true,
       "verified": true,
       "verify_status": "ok",
+      "address_city": "80807 München",
+      "clean_company": "Akkodis Germany Tech Experts GmbH",
       "bewerbung": {
         "status": "gesendet",
         "stelle": "Senior Program Manager - Aerospace",
         "datum": "2026-10-01",
         "gleiche_stelle": false
       },
-      "jd_quelle": "seite",
-      "jd_len": 6735,
-      "fit": 45,
+      "jd_quelle": "api:arbeitsagentur",
+      "jd_len": 2590,
+      "fit": 41,
       "fit_reasons": [
         "🎯 Rolle: Technisches PM (+30)",
-        "🔧 Fachgebiet: Aenderungs-/Freigabemanagement, Maschinenbau, Präzisions-/Messtechnik, KI/Automatisierung (+14)",
+        "🔧 Fachgebiet: Aenderungs-/Freigabemanagement, Maschinenbau, KI/Automatisierung (+10)",
         "📍 München/Umland (+15)"
       ],
       "fit_ko": [
@@ -1556,53 +1549,14 @@
       "fit_basis": "volltext"
     },
     {
-      "source": "linkedin",
-      "url": "https://de.linkedin.com/jobs/view/baugruppenverantwortlicher-f%C3%BCr-scheibenwischeranlagen-w-m-d-at-man-truck-bus-se-4495051161",
-      "title": "Baugruppenverantwortlicher für Scheibenwischeranlagen (w/m/d)",
-      "company": "Baugruppenverantwortlicher für Scheibenwischeranlagen (w/m/d)",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 50,
-      "score_reasons": [
-        "🎯 baugruppenverantwort (+25)",
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "address_city": "München",
-      "clean_company": "MAN Truck &amp; Bus SE",
-      "bewerbung": {
-        "status": "absage",
-        "stelle": "Validierungsingenieur Gesamtfahrzeug - Sonderfahrzeuge",
-        "datum": "2026-09-25",
-        "gleiche_stelle": false
-      },
-      "jd_quelle": "seite",
-      "jd_len": 3782,
-      "fit": 51,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Automotive/Fahrzeug, Konstruktion/CAD, Serie/Industrialisierung, Anforderungen, Maschinenbau (+28)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
       "source": "xing",
-      "url": "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?stelle=Quereinsteiger+zum+KI-Manager+%28m%2Fw%2Fd%29&standort=Iserlohn",
+      "url": "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?stelle=Quereinsteiger+zum+KI-Manager+%28m%2Fw%2Fd%29&standort=Remscheid",
       "title": "Quereinsteiger zum KI-Manager (m/w/d)",
       "company": "Talentspring Academy",
-      "location": "Remote Deutschland (Iserlohn)",
+      "location": "Remote Deutschland (Remscheid)",
       "description": "null Wer wir sind Die Talentspring Academy qualifiziert Quereinsteiger für den Einsatz von Künstlicher Intelligenz im Marketing und Management — ohne dass Vorkenntnisse nötig sind. Je nach gewähltem Kurs dauert die Weiterbildung zwischen wenigen Wochen und bis zu 36 Wochen. Du lernst, KI-Werkzeuge gezielt einzusetzen, Prozesse zu steuern und Inhalte datengestützt zu gestalten. Aufgaben Der Lehrplan führt dich Schritt für Schritt von den Grundlagen der Künstlichen Intelligenz bis zum eigenständigen Einsatz im Marketing-Alltag: KI-Grundlagen: Du verstehst, wie moderne KI-Systeme funktionieren, u",
       "remote": true,
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 47,
       "score_reasons": [
@@ -1613,11 +1567,7 @@
       "alt_sources": [
         {
           "source": "xing",
-          "url": "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?stelle=Quereinsteiger+zum+KI-Manager+%28m%2Fw%2Fd%29&standort=Remscheid"
-        },
-        {
-          "source": "xing",
-          "url": "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?stelle=Quereinsteiger+zum+KI-Manager+%28m%2Fw%2Fd%29&standort=Celle"
+          "url": "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?stelle=Quereinsteiger+zum+KI-Manager+%28m%2Fw%2Fd%29&standort=Hanau"
         },
         {
           "source": "xing",
@@ -1625,13 +1575,17 @@
         },
         {
           "source": "xing",
-          "url": "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?stelle=Quereinsteiger+zum+KI-Manager+%28m%2Fw%2Fd%29&standort=Hanau"
+          "url": "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?stelle=Quereinsteiger+zum+KI-Manager+%28m%2Fw%2Fd%29&standort=Celle"
+        },
+        {
+          "source": "xing",
+          "url": "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?stelle=Quereinsteiger+zum+KI-Manager+%28m%2Fw%2Fd%29&standort=Iserlohn"
         }
       ],
-      "portal_url": "https://www.xing.com/jobs/iserlohn-quereinsteiger-ki-manager-159294755",
+      "portal_url": "https://www.xing.com/jobs/remscheid-quereinsteiger-ki-manager-159294699",
       "link_chain": [
-        "https://www.xing.com/jobs/iserlohn-quereinsteiger-ki-manager-159294755",
-        "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?utm_source=xing&utm_medium=stellenanzeige&utm_campaign=kim-a1-b10-tz&utm_content=b10&stelle=Quereinsteiger+zum+KI-Manager+(m/w/d)&standort=Iserlohn&utm_term=kim-a1"
+        "https://www.xing.com/jobs/remscheid-quereinsteiger-ki-manager-159294699",
+        "https://talentspring.perspectivefunnel.com/67b5d2e833c5b3003bc04c91/?utm_source=xing&utm_medium=stellenanzeige&utm_campaign=kim-a1-b8-g2&utm_content=b8&stelle=Quereinsteiger+zum+KI-Manager+(m/w/d)&standort=Remscheid&utm_term=kim-a1"
       ],
       "final_link": true,
       "final_link_note": "xing/applyUrl",
@@ -1656,7 +1610,7 @@
       "location": "Gräfelfing",
       "description": "",
       "remote": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
+      "first_seen": "2026-12-02T16:53:10.525012",
       "is_new": true,
       "score": 47,
       "score_reasons": [
@@ -1692,17 +1646,580 @@
       "fit_basis": "volltext"
     },
     {
-      "source": "linkedin",
-      "url": "https://de.linkedin.com/jobs/view/senior-program-manager-all-genders-at-bnp-paribas-4496360932",
-      "title": "Senior Program Manager (all genders)",
-      "company": "Senior Program Manager (all genders)",
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004048428-S",
+      "title": "Projektmanager (m/w/d)",
+      "company": "AVENDIS GmbH",
+      "location": "München",
+      "description": "",
+      "salary": "",
+      "homeoffice": true,
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 41,
+      "score_reasons": [
+        "🎯 projektmanager (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [
+        {
+          "source": "jobware",
+          "url": "https://www.jobware.de/job/projektmanager-m-w-d-065218259"
+        }
+      ],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_street": "Reuchlinstraße 10-11",
+      "address_city": "10553 Berlin",
+      "kennziffer": "10001-1004048428-S",
+      "clean_company": "AVENDIS GmbH",
+      "jd_quelle": "api:arbeitsagentur",
+      "jd_len": 2532,
+      "fit": 33,
+      "fit_reasons": [
+        "🎯 Rolle: Projektmanagement (+18)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20225-7ZTOKHGFSSYDKLP8-S",
+      "title": "Projektleiter",
+      "company": "rocket Engineering GmbH",
+      "location": "München",
+      "description": "",
+      "salary": "",
+      "homeoffice": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 41,
+      "score_reasons": [
+        "🎯 projektleiter (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [
+        {
+          "source": "jobware",
+          "url": "https://www.jobware.de/job/projektleiter-065328111"
+        }
+      ],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "80997 München",
+      "kennziffer": "20225-7ZTOKHGFSSYDKLP8-S",
+      "clean_company": "rocket Engineering GmbH",
+      "jd_quelle": "api:arbeitsagentur",
+      "jd_len": 3132,
+      "fit": 30,
+      "fit_reasons": [
+        "🎯 Rolle: Projektleitung, Inhalt Teilprojektleitung (+24)",
+        "🔧 Fachgebiet: Hardware, Entwicklungsprozesse (+7)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+      ],
+      "fit_ko": [
+        "Defense: nur ab 100.000 € (Regel 28.07.)",
+        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "jobware",
+      "url": "https://www.jobware.de/job/projektleiter-w-m-d-brueckenbau-mit-entwicklungsperspektive-w-m-d-065371037",
+      "title": "Projektleiter (w/m/d) Brückenbau mit Entwicklungsperspektive (w/m/d)",
+      "company": "Ingérop Deutschland GmbH",
+      "location": "München",
+      "description": "",
+      "remote": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 41,
+      "score_reasons": [
+        "🎯 projektleiter (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [
+        {
+          "source": "stellenanzeigen",
+          "url": "https://jobs.ingerop.de/application-process/3153034d-629e-dfed-3276-4c1418675cb0#64e1111e917ddb683887ed9d14916113hk5j0dr9Lh"
+        }
+      ],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_street": "Barthstr. 4",
+      "address_city": "80339 München",
+      "clean_company": "INGÉROP Deutschland GmbH",
+      "jd_quelle": "seite",
+      "jd_len": 3718,
+      "fit": 25,
+      "fit_reasons": [
+        "🎯 Rolle: Projektleitung (+18)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [
+        "Studium gefordert, nicht geöffnet"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "jobware",
+      "url": "https://www.jobware.de/job/planer-projektleiter-elektrotechnik-m-w-d-065104296",
+      "title": "Planer/ Projektleiter Elektrotechnik (m/w/d)",
+      "company": "serviceline Personal-Management Münch.GmbH &Co.KG",
+      "location": "München (DE)",
+      "description": "",
+      "remote": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 41,
+      "score_reasons": [
+        "🎯 projektleiter (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [
+        {
+          "source": "jobware",
+          "url": "https://www.jobware.de/job/planer-projektleiter-elektrotechnik-m-w-d-064628005"
+        },
+        {
+          "source": "bundesagentur",
+          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15924-F6HFVERIDSN2U9YJ-S"
+        }
+      ],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "kennziffer": "M-ND-18032026",
+      "jd_quelle": "seite",
+      "jd_len": 7472,
+      "fit": 30,
+      "fit_reasons": [
+        "🎯 Rolle: Projektleitung, Inhalt Projektingenieur (+24)",
+        "🔧 Fachgebiet: KI/Automatisierung (+2)",
+        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
+        "📍 München/Umland (+15)",
+        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
+      ],
+      "fit_ko": [
+        "Rolle: Bau/TGA",
+        "Defense: nur ab 100.000 € (Regel 28.07.)"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "xing",
+      "url": "https://www.diakonie.at/jobplattform/offene-stellen/projektmanager-in-projektentwicklung-gesundheitsbereich",
+      "title": "Projektmanager:in / Projektentwicklung Gesundheitsbereich",
+      "company": "Diakoniewerk",
+      "location": "Remote Deutschland (Gallneukirchen)",
+      "description": "Ab Q1/2027 Vollzeit Diakoniewerk Verwaltung, 4210 Gallneukirchen 37 Wochenstunden, All-In Seit über 150 Jahren gestaltet das Diakoniewerk eine zukunftsorientierte, soziale und inklusive Gesellschaft. Starke Basis sind dabei rund 250 Standorte in 6 Bundesländern. Neben den Sozialen Dienstleistungen ist das Geschäftsfeld Gesundheit ein wichtiges und sich dynamisch entwickelndes Standbein des Diakoniewerks. Im Zuge des weiteren Ausbaus unseres Geschäftsfelds suchen wir genau Sie zur Verstärkung unseres Teams! Aufgaben Entwicklung und Planung von Projekten und Vorhaben im Gesundheitsbereich, z. B.",
+      "remote": true,
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 38,
+      "score_reasons": [
+        "🎯 projektmanager (+16)",
+        "📍 remote (+22)"
+      ],
+      "category": "pm",
+      "alt_sources": [
+        {
+          "source": "xing",
+          "url": "https://www.xing.com/jobs/gallneukirchen-projektmanager-projektentwicklung-gesundheitsbereich-diakoniewerk-verwaltung-4210-gallneukirchen-oberoesterreich-37-wochenstunden-all-158857555"
+        }
+      ],
+      "portal_url": "https://www.xing.com/jobs/gallneukirchen-projektmanager-projektentwicklung-gesundheitsbereich-158859108",
+      "link_chain": [
+        "https://www.xing.com/jobs/gallneukirchen-projektmanager-projektentwicklung-gesundheitsbereich-158859108",
+        "https://www.diakonie.at/jobplattform/offene-stellen/projektmanager-in-projektentwicklung-gesundheitsbereich?utm_source=xing.com"
+      ],
+      "final_link": true,
+      "final_link_note": "xing/applyUrl",
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "41212 Elisabeth",
+      "jd_quelle": "seite",
+      "jd_len": 6135,
+      "fit": 30,
+      "fit_reasons": [
+        "🎯 Rolle: Projektmanagement (+18)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "📍 Remote (+12, Anteil prüfen)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "neura",
+      "url": "https://jobs.neura-robotics.com/offer/concept-engineer-human/719071c3-61f2-42d8-944b-e8797b382c13",
+      "title": "Concept Engineer (human)",
+      "company": "NEURA Robotics",
+      "location": "Freising (Oberbayern)",
+      "description": "",
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 36,
+      "score_reasons": [
+        "🎯 robotics (+16)",
+        "🎯 concept engineer (+20)"
+      ],
+      "category": "auto",
+      "alt_sources": [
+        {
+          "source": "neura",
+          "url": "https://jobs.neura-robotics.com/offer/concept-engineer-human/45c9f621-d148-427f-bd5b-4bf5fdd5e6b4"
+        }
+      ],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "Freising (Oberbayern)",
+      "clean_company": "Neura Robotics",
+      "bewerbung": {
+        "status": "absage",
+        "stelle": "Concept Engineer (Growth Team, München)",
+        "datum": "2026-10-01",
+        "gleiche_stelle": true
+      },
+      "jd_quelle": "seite",
+      "jd_len": 2037,
+      "fit": 63,
+      "fit_reasons": [
+        "🎯 Rolle: Konzeptentwicklung (+26)",
+        "🔧 Fachgebiet: Robotik/Mechatronik, Anforderungen, Maschinenbau, Engineering (EN), KI/Automatisierung (+20)",
+        "📍 München/Umland (+15)",
+        "✅ Kernrolle + Fachgebiet passen zusammen (+10)"
+      ],
+      "fit_ko": [
+        "Studium gefordert, nicht geöffnet"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "neura",
+      "url": "https://jobs.neura-robotics.com/offer/senior-concept-engineer-human/e58fffd5-42e7-429c-abf8-7d9a6cea13a1",
+      "title": "(Senior) Concept Engineer - (human)",
+      "company": "NEURA Robotics",
+      "location": "Freising (Oberbayern)",
+      "description": "",
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 36,
+      "score_reasons": [
+        "🎯 robotics (+16)",
+        "🎯 concept engineer (+20)"
+      ],
+      "category": "auto",
+      "alt_sources": [
+        {
+          "source": "neura",
+          "url": "https://jobs.neura-robotics.com/offer/senior-concept-engineer-human/52f048d8-2776-4055-8bca-41a4a6f54591"
+        }
+      ],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "Freising (Oberbayern)",
+      "clean_company": "Neura Robotics",
+      "bewerbung": {
+        "status": "absage",
+        "stelle": "Concept Engineer (Growth Team, München)",
+        "datum": "2026-10-01",
+        "gleiche_stelle": true
+      },
+      "jd_quelle": "seite",
+      "jd_len": 2025,
+      "fit": 63,
+      "fit_reasons": [
+        "🎯 Rolle: Konzeptentwicklung (+26)",
+        "🔧 Fachgebiet: Robotik/Mechatronik, Anforderungen, Maschinenbau, Engineering (EN), KI/Automatisierung (+20)",
+        "📍 München/Umland (+15)",
+        "✅ Kernrolle + Fachgebiet passen zusammen (+10)"
+      ],
+      "fit_ko": [
+        "Studium gefordert, nicht geöffnet"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "xing",
+      "url": "https://pmx.jobs.personio.de/job/2861034?language=de",
+      "title": "Entwicklungsingenieur Fahrzeugkomponenten (m/w/d)",
+      "company": "pmX Group",
+      "location": "München",
+      "description": "Deine Aufgaben Steuerung konstruktiver Entwicklungsaufgaben in internen und externen Projekten sowie bei Entwicklungspartnern in Indien Durchführung von Konstruktionsüberarbeitungen, Detail- und Einbaukonstruktionen Erstellung von Konzepten, technischen Zeichnungen und Entwicklungsdokumentationen Entwicklung und Weiterentwicklung von Komponenten für Speichersysteme, Anbauteile und Aufbau-/Unterfahrschutzsysteme Durchführung von Packageuntersuchungen Verwaltung und Ablage technischer Daten in Windchill Koordination und Betreuung externer Dienstleister und Lieferanten Dein Profil Abgeschlossenes",
+      "remote": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 35,
+      "score_reasons": [
+        "🚗 fahrzeug (+10)",
+        "📍 münchen (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [
+        {
+          "source": "personio:pmx",
+          "url": "https://pmx.jobs.personio.de/job/2861034?language=de"
+        }
+      ],
+      "portal_url": "https://www.xing.com/jobs/muenchen-entwicklungsingenieur-fahrzeugkomponenten-158814912",
+      "link_chain": [
+        "https://www.xing.com/jobs/muenchen-entwicklungsingenieur-fahrzeugkomponenten-158814912",
+        "https://pmx.jobs.personio.de/job/2861034?language=de&utm_source=xing.com"
+      ],
+      "final_link": true,
+      "final_link_note": "xing/applyUrl",
+      "verified": true,
+      "verify_status": "ok-spa",
+      "address_city": "70372 Stuttgart",
+      "bewerbung": {
+        "status": "absage",
+        "stelle": "Fahrzeugfunktionsverantwortung Gesamtfahrzeug (m/w/d)",
+        "datum": "2026-10-05",
+        "gleiche_stelle": true
+      },
+      "jd_quelle": "seite",
+      "jd_len": 2169,
+      "fit": 64,
+      "fit_reasons": [
+        "🎯 Rolle: Entwicklung/Konstruktion (+16)",
+        "🔧 Fachgebiet: Automotive/Fahrzeug, Karosserie/Interieur, Konstruktion/CAD, Gesamtfahrzeug/Package, Maschinenbau (+35)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+      ],
+      "fit_ko": [
+        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "neura",
+      "url": "https://jobs.neura-robotics.com/offer/electrician-for-prototyping-human/d1a8fd10-83a7-434b-a204-86ebffce7faf",
+      "title": "Electrician for Prototyping (human)",
+      "company": "NEURA Robotics",
+      "location": "Freising (Oberbayern)",
+      "description": "",
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 28,
+      "score_reasons": [
+        "🎯 prototyp (+12)",
+        "🎯 robotics (+16)"
+      ],
+      "category": "auto",
+      "alt_sources": [
+        {
+          "source": "neura",
+          "url": "https://jobs.neura-robotics.com/offer/electrician-for-prototyping-human/38f62915-b13c-4dcc-92b2-7eba69bb5e8e"
+        }
+      ],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "Freising (Oberbayern)",
+      "clean_company": "Neura Robotics",
+      "bewerbung": {
+        "status": "absage",
+        "stelle": "Concept Engineer (Growth Team, München)",
+        "datum": "2026-10-01",
+        "gleiche_stelle": false
+      },
+      "jd_quelle": "seite",
+      "jd_len": 1845,
+      "fit": 44,
+      "fit_reasons": [
+        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
+        "🔧 Fachgebiet: Steuergeraete/Sensorik, Robotik/Mechatronik, Prototypen, Engineering (EN) (+25)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004066280-S",
+      "title": "Associate Program Manager (m/w/d) – Internationale Kundenprogramme und Medientechnik",
+      "company": "FORTE Germany GmbH",
+      "location": "München",
+      "description": "",
+      "salary": "",
+      "homeoffice": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 25,
+      "score_reasons": [
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [
+        {
+          "source": "xing",
+          "url": "https://www.xing.com/jobs/muenchen-associate-program-manager-internationale-kundenprogramme-medientechnik-159389254"
+        },
+        {
+          "source": "jobware",
+          "url": "https://www.jobware.de/job/associate-program-manager-m-w-d-internationale-kundenprogramme-und-medientechnik-065286844"
+        }
+      ],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "80335 München",
+      "kennziffer": "10001-1004066280-S",
+      "clean_company": "FORTE Germany GmbH",
+      "jd_quelle": "api:arbeitsagentur",
+      "jd_len": 6747,
+      "fit": 47,
+      "fit_reasons": [
+        "🎯 Rolle: Programmsteuerung, Inhalt PMO/Process Excellence (+22)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "📍 München/Umland (+15)",
+        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "xing",
+      "url": "https://www.xing.com/jobs/muenchen-entwicklungsingenieur-leichtbau-composites-159503367",
+      "title": "Entwicklungsingenieur Leichtbau & Composites (m/w/d)",
+      "company": "Forward Engineering GmbH",
+      "location": "München",
+      "description": "Gestalte die Leichtbaustrukturen von morgen, vom ersten CAD-Konzeptentwurf bis zur Serie. Als Entwicklungsingenieur (m/w/d) bei Forward Engineering in München leitest du Multi-Material- und Composite-Projekte für OEMs und Tier-1-Zulieferer aus Automotive, Aerospace und Robotik. Du konstruierst selbst im CAD, bist technischer Ansprechpartner für unsere Kunden und arbeitest eng mit internen und externen Teams in Japan, China und den USA zusammen. 📍 München – vor Ort, Homeoffice nach Absprache 💼 Vollzeit, unbefristet 💶 55.000 – 65.000 € brutto pro Jahr, je nach Erfahrung 🗓️ Start: ab sofort Deine",
+      "remote": false,
+      "first_seen": "2026-12-02T16:53:10.525012",
+      "is_new": true,
+      "score": 25,
+      "score_reasons": [
+        "📍 münchen (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "portal_url": "https://www.xing.com/jobs/muenchen-entwicklungsingenieur-leichtbau-composites-159503367",
+      "link_chain": [
+        "https://www.xing.com/jobs/muenchen-entwicklungsingenieur-leichtbau-composites-159503367"
+      ],
+      "final_link": true,
+      "final_link_note": "xing-direktbewerbung",
+      "verified": true,
+      "verify_status": "ok",
+      "address_street": "Frei-Otto-Straße 22",
+      "address_city": "80797 München",
+      "clean_company": "Forward Engineering GmbH",
+      "jd_quelle": "seite",
+      "jd_len": 4617,
+      "fit": 86,
+      "fit_reasons": [
+        "🎯 Rolle: Entwicklung/Konstruktion, Inhalt Projektingenieur (+22)",
+        "🔧 Fachgebiet: Automotive/Fahrzeug, Robotik/Mechatronik, Konstruktion/CAD, Prototypen, Serie/Industrialisierung (+35)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)",
+        "✅ Kernrolle + Fachgebiet passen zusammen (+10)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003975909-S",
+      "title": "Senior Project Manager / Programm Lead (w/m/d)",
+      "company": "TÜV SÜD AG",
+      "location": "München",
+      "description": "",
+      "salary": "",
+      "homeoffice": true,
+      "first_seen": "2026-12-02T14:47:37.432112",
+      "is_new": false,
+      "score": 63,
+      "score_reasons": [
+        "🎯 senior project manager (+22)",
+        "🎯 project manager (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_street": "Westendstr. 199",
+      "address_city": "80686 München",
+      "kennziffer": "10001-1003975909-S",
+      "clean_company": "TÜV SÜD AG",
+      "jd_quelle": "api:arbeitsagentur",
+      "jd_len": 5334,
+      "fit": 35,
+      "fit_reasons": [
+        "🎯 Rolle: Projektmanagement, Inhalt PMO/Process Excellence (+24)",
+        "🔧 Fachgebiet: KI/Automatisierung (+2)",
+        "⛔ Fremdgebiet: Softwarebranche (−10)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "stepstone",
+      "url": "https://www.stepstone.de/stellenangebote--Senior-Projektmanager-MA-Gesundheitswesen-m-w-d-Muenchen-Oberender-AG--12816353-inline.html",
+      "title": "Senior Projektmanager - M&A / Gesundheitswesen (m/w/d)",
+      "company": "",
+      "location": "München",
+      "such_ort": "muenchen",
+      "description": "",
+      "first_seen": "2026-12-02T14:47:37.432112",
+      "is_new": false,
+      "score": 63,
+      "score_reasons": [
+        "🎯 senior projektmanager (+22)",
+        "🎯 projektmanager (+16)",
+        "📍 muenchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok-suche+cache",
+      "address_city": "80331 München",
+      "clean_company": "Oberender AG",
+      "final_link_note": "stepstone-direktbewerbung",
+      "jd_quelle": "seite",
+      "jd_len": 4217,
+      "fit": 31,
+      "fit_reasons": [
+        "🎯 Rolle: Projektmanagement, Inhalt Konzeptentwicklung (+24)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [
+        "Studium gefordert, nicht geöffnet"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "personio:pmx",
+      "url": "https://pmx.jobs.personio.de/job/2741144?language=de",
+      "title": "Product Owner – Project Management Systems (m/w/d)",
+      "company": "pmX",
       "location": "München",
       "description": "",
       "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 45,
+      "is_new": false,
+      "score": 53,
       "score_reasons": [
-        "🎯 senior program manager (+20)",
+        "🎯 product owner (+12)",
+        "🎯 project management (+16)",
         "📍 münchen (+25)"
       ],
       "category": "pm",
@@ -1710,19 +2227,18 @@
       "final_link": true,
       "verified": true,
       "verify_status": "ok-spa",
-      "address_city": "München",
-      "clean_company": "BNP Paribas",
-      "jd_quelle": "seite",
-      "jd_len": 4136,
-      "fit": 13,
+      "address_city": "70372 Stuttgart",
+      "jd_quelle": "api:personio",
+      "jd_len": 1979,
+      "fit": 37,
       "fit_reasons": [
-        "🎯 Rolle: Programmsteuerung (+16)",
+        "🎯 Rolle: Projektmanagement, Inhalt Systems Engineering (+24)",
         "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "⛔ Fremdgebiet: Finanzen/Versicherung (−10)",
-        "📍 München/Umland (+15)"
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
       ],
       "fit_ko": [
-        "Studium gefordert, nicht geöffnet"
+        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
       ],
       "fit_basis": "volltext"
     },
@@ -1735,7 +2251,7 @@
       "description": "",
       "remote": false,
       "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
+      "is_new": false,
       "score": 45,
       "score_reasons": [
         "🎯 projektleiter (+16)",
@@ -1764,51 +2280,6 @@
       "fit_basis": "volltext"
     },
     {
-      "source": "bundesagentur",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15924-F6HFVERIDSN2U9YJ-S",
-      "title": "Planer/ Projektleiter Elektrotechnik (m/w/d)",
-      "company": "serviceline Personal-Management Münch.GmbH &Co.KG",
-      "location": "München",
-      "description": "",
-      "salary": "",
-      "homeoffice": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektleiter (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [
-        {
-          "source": "jobware",
-          "url": "https://www.jobware.de/job/planer-projektleiter-elektrotechnik-m-w-d-065104296"
-        }
-      ],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "80331 München",
-      "kennziffer": "M-ND-18032026",
-      "clean_company": "serviceline Personal-Management Münch.GmbH &Co.KG",
-      "jd_quelle": "api:arbeitsagentur",
-      "jd_len": 3359,
-      "fit": 30,
-      "fit_reasons": [
-        "🎯 Rolle: Projektleitung, Inhalt Projektingenieur (+24)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
-        "📍 München/Umland (+15)",
-        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
-      ],
-      "fit_ko": [
-        "Rolle: Bau/TGA",
-        "Defense: nur ab 100.000 € (Regel 28.07.)"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
       "source": "xing",
       "url": "https://jobboerse.iabg.de/engage/jobexchange/showJobOfferDetail.do;jsessionid=97D4196270404DD4FD42602FBAC8CA62?jobOfferId=2c9385029b2d07e6019b30bdd4b92d34&j=myjobexchange&organizationUnitId=",
       "title": "(Senior) Projektleiter Plattformen Land (m/w/d)",
@@ -1817,7 +2288,7 @@
       "description": "Bei Interesse können Sie uns Ihre Bewerbung übermitteln. (Senior) Projektleiter Plattformen Land (m/w/d) Standort Ottobrunn bei München / Koblenz Beschreibung der Stelle Mit unserem interdisziplinären Team aus Expert:innen arbeiten Sie in der Projektleitung in allen Phasen der Beschaffung und Nutzung im Kontext militärischer Landplattformen. Gestalten Sie gemeinsam mit uns die Zukunft der Streitkräfte. In unserer Abteilung \"Systeme Land Kampf\" analysieren und bewerten wir komplexe militärische Systeme des Heeres und beraten entlang des gesamtes Rüstungsprozesses von der Konzeption über die Ent",
       "remote": false,
       "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
+      "is_new": false,
       "score": 41,
       "score_reasons": [
         "🎯 projektleiter (+16)",
@@ -1850,143 +2321,14 @@
       "fit_basis": "volltext"
     },
     {
-      "source": "jobware",
-      "url": "https://www.jobware.de/job/projektleiter-065328111",
-      "title": "Projektleiter",
-      "company": "rocket Engineering GmbH",
-      "location": "München (DE)",
-      "description": "",
-      "remote": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektleiter (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [
-        {
-          "source": "bundesagentur",
-          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20225-7ZTOKHGFSSYDKLP8-S"
-        }
-      ],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "kennziffer": "20225-7ZTOKHGFSSYDKLP8-S",
-      "jd_quelle": "seite",
-      "jd_len": 7067,
-      "fit": 30,
-      "fit_reasons": [
-        "🎯 Rolle: Projektleitung, Inhalt Teilprojektleitung (+24)",
-        "🔧 Fachgebiet: Hardware, Entwicklungsprozesse, KI/Automatisierung (+9)",
-        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [
-        "Defense: nur ab 100.000 € (Regel 28.07.)",
-        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "jobware",
-      "url": "https://www.jobware.de/job/projektmanager-m-w-d-065218259",
-      "title": "Projektmanager (m/w/d)",
-      "company": "AVENDIS GmbH",
-      "location": "München (DE), Greven, Westfalen (DE), Fulda (DE), Cottbus (DE), Düsseldorf (DE), Berlin (DE), Westerstede (DE), Mannheim (DE), Bremen (DE)",
-      "description": "",
-      "remote": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektmanager (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [
-        {
-          "source": "bundesagentur",
-          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004048428-S"
-        }
-      ],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "kennziffer": "10001-1004048428-S",
-      "jd_quelle": "seite",
-      "jd_len": 6733,
-      "fit": 21,
-      "fit_reasons": [
-        "🎯 Rolle: Projektmanagement (+18)",
-        "🔧 Fachgebiet: Automotive/Fahrzeug, KI/Automatisierung (+8)",
-        "⛔ Fremdgebiet: IT-Infrastruktur, Bau/TGA/Immobilien (−20)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "stellenanzeigen",
-      "url": "https://jobs.ingerop.de/application-process/3153034d-629e-dfed-3276-4c1418675cb0#64e1111e917ddb683887ed9d14916113hk5j0dr9Lh",
-      "title": "Projektleiter (w/m/d) Brückenbau mit Entwicklungsperspektive (w/m/d)",
-      "company": "",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektleiter (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [
-        {
-          "source": "jobware",
-          "url": "https://www.jobware.de/job/projektleiter-w-m-d-brueckenbau-mit-entwicklungsperspektive-w-m-d-065371037"
-        }
-      ],
-      "portal_url": "https://www.stellenanzeigen.de/job/projektleiter-w-m-d-brueckenbau-mit-entwicklungsperspektive-w-m-d-muenchen-sde-137285/",
-      "link_chain": [
-        "https://www.stellenanzeigen.de/job/projektleiter-w-m-d-brueckenbau-mit-entwicklungsperspektive-w-m-d-muenchen-sde-137285/",
-        "https://anzeigenvorschau.net/bestmedia/img/1438368/2562841/cl/8326f35a7ea344f740ad9282dc49ca9ee8fc2b27/L5584721#64e1111e917ddb683887ed9d14916113hk5j0dr9Lh",
-        "https://jobs.ingerop.de/application-process/3153034d-629e-dfed-3276-4c1418675cb0#64e1111e917ddb683887ed9d14916113hk5j0dr9Lh"
-      ],
-      "final_link": true,
-      "final_link_note": "apply_now_button",
-      "verified": true,
-      "verify_status": "ok",
-      "address_street": "Barthstraße 4",
-      "address_city": "80339 München",
-      "clean_company": "Ingérop Deutschland GmbH",
-      "jd_quelle": "seite",
-      "jd_len": 464,
-      "fit": 33,
-      "fit_reasons": [
-        "🎯 Rolle: Projektleitung (+18)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "📍 München/Umland (+15)",
-        "ℹ️ Nur Titel lesbar, Volltext fehlt (max. 55)"
-      ],
-      "fit_ko": [
-        "Anzeigenseite zeigt andere Inhalte (evtl. offline, vor Bewerbung öffnen)"
-      ],
-      "fit_basis": "titel"
-    },
-    {
-      "source": "xing",
+      "source": "personio:pmx",
       "url": "https://pmx.jobs.personio.de/job/2871197?language=de",
       "title": "Entwicklungsingenieur Interieur / Innenraumverkleidung (m/w/d)",
-      "company": "pmX Group",
+      "company": "pmX",
       "location": "München",
-      "description": "Deine Aufgaben Bearbeitung und Koordination der Seitenvollverkleidung Auslegung und Konstruktion von Metall- und Kunststoffkomponenten Packageabsicherung der Einbauten über Fahrzeugvarianz Abstimmung mit internen Schnittstellen Abstimmung und Koordination von externen Entwicklungspartnern Mitarbeit im SE-Team Datenmanagement in Windchill Dein Profil Ingenieur/in, Fahrzeug- oder Maschinenbaustudium oder ähnliches Mehrjährige Erfahrung bzgl. Serienentwicklung nach Produktentstehungsprozess Auslegungskompetenz sowohl auf der Kunststoffseite wie auch in Aludruckguss und Stahlschweißgruppen Fundier",
-      "remote": false,
+      "description": "",
       "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
+      "is_new": false,
       "score": 39,
       "score_reasons": [
         "🎯 interieur (+14)",
@@ -1995,28 +2337,16 @@
       "category": "auto",
       "alt_sources": [
         {
-          "source": "personio:pmx",
-          "url": "https://pmx.jobs.personio.de/job/2871197?language=de"
+          "source": "xing",
+          "url": "https://www.xing.com/jobs/muenchen-entwicklungsingenieur-interieur-innenraumverkleidung-159008279"
         }
       ],
-      "portal_url": "https://www.xing.com/jobs/muenchen-entwicklungsingenieur-interieur-innenraumverkleidung-159008279",
-      "link_chain": [
-        "https://www.xing.com/jobs/muenchen-entwicklungsingenieur-interieur-innenraumverkleidung-159008279",
-        "https://pmx.jobs.personio.de/job/2871197?language=de&utm_source=xing.com"
-      ],
       "final_link": true,
-      "final_link_note": "xing/applyUrl",
       "verified": true,
       "verify_status": "ok-spa",
       "address_city": "70372 Stuttgart",
-      "bewerbung": {
-        "status": "absage",
-        "stelle": "Fahrzeugfunktionsverantwortung Gesamtfahrzeug (m/w/d)",
-        "datum": "2026-10-05",
-        "gleiche_stelle": false
-      },
-      "jd_quelle": "seite",
-      "jd_len": 1753,
+      "jd_quelle": "api:personio",
+      "jd_len": 817,
       "fit": 82,
       "fit_reasons": [
         "🎯 Rolle: Entwicklung/Konstruktion, Inhalt Validierung/Erprobung (+22)",
@@ -2029,175 +2359,6 @@
     },
     {
       "source": "xing",
-      "url": "https://www.diakonie.at/jobplattform/offene-stellen/projektmanager-in-projektentwicklung-gesundheitsbereich",
-      "title": "Projektmanager:in / Projektentwicklung Gesundheitsbereich Diakoniewerk Verwaltung, 4210 Gallneukirchen, Oberösterreich 37 Wochenstunden, All-In",
-      "company": "Diakoniewerk",
-      "location": "Remote Deutschland (Gallneukirchen)",
-      "description": "Ab Q1/2027 Vollzeit Diakoniewerk Verwaltung, 4210 Gallneukirchen 37 Wochenstunden, All-In Seit über 150 Jahren gestaltet das Diakoniewerk eine zukunftsorientierte, soziale und inklusive Gesellschaft. Starke Basis sind dabei rund 250 Standorte in 6 Bundesländern. Neben den Sozialen Dienstleistungen ist das Geschäftsfeld Gesundheit ein wichtiges und sich dynamisch entwickelndes Standbein des Diakoniewerks. Im Zuge des weiteren Ausbaus unseres Geschäftsfelds suchen wir genau Sie zur Verstärkung unseres Teams! Aufgaben Entwicklung und Planung von Projekten und Vorhaben im Gesundheitsbereich, z. B.",
-      "remote": true,
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 38,
-      "score_reasons": [
-        "🎯 projektmanager (+16)",
-        "📍 remote (+22)"
-      ],
-      "category": "pm",
-      "alt_sources": [
-        {
-          "source": "xing",
-          "url": "https://www.xing.com/jobs/gallneukirchen-projektmanager-projektentwicklung-gesundheitsbereich-158859108"
-        }
-      ],
-      "portal_url": "https://www.xing.com/jobs/gallneukirchen-projektmanager-projektentwicklung-gesundheitsbereich-diakoniewerk-verwaltung-4210-gallneukirchen-oberoesterreich-37-wochenstunden-all-158857555",
-      "link_chain": [
-        "https://www.xing.com/jobs/gallneukirchen-projektmanager-projektentwicklung-gesundheitsbereich-diakoniewerk-verwaltung-4210-gallneukirchen-oberoesterreich-37-wochenstunden-all-158857555",
-        "https://www.diakonie.at/jobplattform/offene-stellen/projektmanager-in-projektentwicklung-gesundheitsbereich?utm_source=xing.com"
-      ],
-      "final_link": true,
-      "final_link_note": "xing/applyUrl",
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "41212 Elisabeth",
-      "jd_quelle": "seite",
-      "jd_len": 6135,
-      "fit": 30,
-      "fit_reasons": [
-        "🎯 Rolle: Projektmanagement (+18)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "📍 Remote (+12, Anteil prüfen)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "neura",
-      "url": "https://jobs.neura-robotics.com/offer/senior-concept-engineer-human/52f048d8-2776-4055-8bca-41a4a6f54591",
-      "title": "(Senior) Concept Engineer - (human)",
-      "company": "NEURA Robotics",
-      "location": "Riederich",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 36,
-      "score_reasons": [
-        "🎯 robotics (+16)",
-        "🎯 concept engineer (+20)"
-      ],
-      "category": "auto",
-      "alt_sources": [
-        {
-          "source": "neura",
-          "url": "https://jobs.neura-robotics.com/offer/senior-concept-engineer-human/e58fffd5-42e7-429c-abf8-7d9a6cea13a1"
-        }
-      ],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "Riederich",
-      "clean_company": "Neura Robotics",
-      "bewerbung": {
-        "status": "absage",
-        "stelle": "Concept Engineer (Growth Team, München)",
-        "datum": "2026-10-01",
-        "gleiche_stelle": true
-      },
-      "jd_quelle": "seite",
-      "jd_len": 2025,
-      "fit": 58,
-      "fit_reasons": [
-        "🎯 Rolle: Konzeptentwicklung (+26)",
-        "🔧 Fachgebiet: Robotik/Mechatronik, Anforderungen, Maschinenbau, Engineering (EN), KI/Automatisierung (+20)",
-        "📍 Stuttgart-Region, Robotik-Spur Modell B (+10, Mo–Do vor Ort, CLAUDE.md §33)",
-        "✅ Kernrolle + Fachgebiet passen zusammen (+10)"
-      ],
-      "fit_ko": [
-        "Studium gefordert, nicht geöffnet"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "neura",
-      "url": "https://jobs.neura-robotics.com/offer/concept-engineer-human/45c9f621-d148-427f-bd5b-4bf5fdd5e6b4",
-      "title": "Concept Engineer (human)",
-      "company": "NEURA Robotics",
-      "location": "Riederich",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 36,
-      "score_reasons": [
-        "🎯 robotics (+16)",
-        "🎯 concept engineer (+20)"
-      ],
-      "category": "auto",
-      "alt_sources": [
-        {
-          "source": "neura",
-          "url": "https://jobs.neura-robotics.com/offer/concept-engineer-human/719071c3-61f2-42d8-944b-e8797b382c13"
-        }
-      ],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "Riederich",
-      "clean_company": "Neura Robotics",
-      "bewerbung": {
-        "status": "absage",
-        "stelle": "Concept Engineer (Growth Team, München)",
-        "datum": "2026-10-01",
-        "gleiche_stelle": true
-      },
-      "jd_quelle": "seite",
-      "jd_len": 2037,
-      "fit": 58,
-      "fit_reasons": [
-        "🎯 Rolle: Konzeptentwicklung (+26)",
-        "🔧 Fachgebiet: Robotik/Mechatronik, Anforderungen, Maschinenbau, Engineering (EN), KI/Automatisierung (+20)",
-        "📍 Stuttgart-Region, Robotik-Spur Modell B (+10, Mo–Do vor Ort, CLAUDE.md §33)",
-        "✅ Kernrolle + Fachgebiet passen zusammen (+10)"
-      ],
-      "fit_ko": [
-        "Studium gefordert, nicht geöffnet"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "linkedin",
-      "url": "https://de.linkedin.com/jobs/view/teamleitung-leben-mit-behinderung-m-w-d-at-sozialverband-vdk-bayern-e-v-4494586752",
-      "title": "Teamleitung Leben mit Behinderung (m/w/d)",
-      "company": "Teamleitung Leben mit Behinderung (m/w/d)",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 35,
-      "score_reasons": [
-        "🎯 teamleitung (+10)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "address_city": "München",
-      "clean_company": "Sozialverband VdK Bayern e.V.",
-      "jd_quelle": "seite",
-      "jd_len": 4635,
-      "fit": 16,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Steuergeraete/Sensorik (+5)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [
-        "Studium gefordert, nicht geöffnet"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "xing",
       "url": "http://rodenstock.hr4you.org/generator.php?id=2074&changelanguage=de",
       "title": "Produktmanager Brillengläser DACH (m/w/d)",
       "company": "RODENSTOCK GMBH",
@@ -2205,7 +2366,7 @@
       "description": "Sie sehen Freiheiten als Chance für neue Wege? Sie sagen, was Sie denken, und Sie tun, was Sie sagen? Erfolge treiben Sie an, neue Herausforderungen anzunehmen und diese mit Leidenschaft zu meistern? Dann sind Sie bei uns genau richtig! Produktmanager Brillengläser DACH (m/w/d) befristet auf 24 Monate im Rahmen einer Elternzeitvertretung Ihre Aufgaben Betreuung und Weiterentwicklung eines Brillenglas- und Messtechnik-Portfolios in Deutschland Erstellung von Wettbewerbs-, Umsatz- und Portfolioanalysen zur Unterstützung des nationalen Vertriebs sowie zur Ableitung von Produktentwicklungstrends M",
       "remote": false,
       "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
+      "is_new": false,
       "score": 33,
       "score_reasons": [
         "📍 münchen (+25)",
@@ -2242,81 +2403,6 @@
       "fit_basis": "volltext"
     },
     {
-      "source": "linkedin",
-      "url": "https://de.linkedin.com/jobs/view/projektmananger-rollout-lkw-ladeinfrastruktur-m-w-d-at-engie-deutschland-4432370535",
-      "title": "Projektmananger Rollout LKW Ladeinfrastruktur (m/w/d)",
-      "company": "Projektmananger Rollout LKW Ladeinfrastruktur (m/w/d)",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 33,
-      "score_reasons": [
-        "🎯 ladeinfrastruktur (+8)",
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "address_city": "München",
-      "clean_company": "ENGIE Deutschland",
-      "jd_quelle": "seite",
-      "jd_len": 4594,
-      "fit": 29,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Automotive/Fahrzeug, E-Mobilitaet (+10)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "neura",
-      "url": "https://jobs.neura-robotics.com/offer/electrician-for-prototyping-human/38f62915-b13c-4dcc-92b2-7eba69bb5e8e",
-      "title": "Electrician for Prototyping (human)",
-      "company": "NEURA Robotics",
-      "location": "Riederich",
-      "description": "",
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 28,
-      "score_reasons": [
-        "🎯 prototyp (+12)",
-        "🎯 robotics (+16)"
-      ],
-      "category": "auto",
-      "alt_sources": [
-        {
-          "source": "neura",
-          "url": "https://jobs.neura-robotics.com/offer/electrician-for-prototyping-human/d1a8fd10-83a7-434b-a204-86ebffce7faf"
-        }
-      ],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "Riederich",
-      "clean_company": "Neura Robotics",
-      "bewerbung": {
-        "status": "absage",
-        "stelle": "Concept Engineer (Growth Team, München)",
-        "datum": "2026-10-01",
-        "gleiche_stelle": false
-      },
-      "jd_quelle": "seite",
-      "jd_len": 1845,
-      "fit": 39,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Steuergeraete/Sensorik, Robotik/Mechatronik, Prototypen, Engineering (EN) (+25)",
-        "📍 Stuttgart-Region, Robotik-Spur Modell B (+10, Mo–Do vor Ort, CLAUDE.md §33)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
       "source": "xing",
       "url": "https://join.toptica.com/de/career/2802",
       "title": "Program Manager Strategic OEM Accounts – Halbleiter (m/w/d)",
@@ -2325,7 +2411,7 @@
       "description": "Gräfelfing bei München Mit Berufserfahrung Vollzeit Verantwortungsbereich: End-to-End-Verantwortung für strategische OEM-Programme, z. B. die Entwicklung kundenspezifischer Lasersysteme und OEM-Module für führende Halbleiter-Equipment-Hersteller – mehrjährige Programme im Volumen von mehreren Millionen Euro Verantwortung für Business Case und Profitabilität Ihrer Programme über den gesamten Lebenszyklus – von der Entwicklung bis zum OEM-Service Zentrale Ansprechperson für den Kunden, Ausbau unseres Netzwerks und Verantwortung für die strategische Kundenbeziehung inkl. Diskussion von Technologi",
       "remote": false,
       "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
+      "is_new": false,
       "score": 25,
       "score_reasons": [
         "📍 münchen (+25)"
@@ -2349,43 +2435,6 @@
         "🔧 Fachgebiet: Automotive/Fahrzeug, Aenderungs-/Freigabemanagement, Präzisions-/Messtechnik (+24)",
         "📍 München/Umland (+15)",
         "✅ Kernrolle + Fachgebiet passen zusammen (+10)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "jobware",
-      "url": "https://www.jobware.de/job/associate-program-manager-m-w-d-internationale-kundenprogramme-und-medientechnik-065286844",
-      "title": "Associate Program Manager (m/w/d) - Internationale Kundenprogramme und Medientechnik",
-      "company": "FORTE Germany GmbH",
-      "location": "München (DE)",
-      "description": "",
-      "remote": false,
-      "first_seen": "2026-12-02T14:47:37.432112",
-      "is_new": true,
-      "score": 25,
-      "score_reasons": [
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [
-        {
-          "source": "bundesagentur",
-          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004066280-S"
-        }
-      ],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "kennziffer": "10001-1004066280-S",
-      "jd_quelle": "seite",
-      "jd_len": 10871,
-      "fit": 55,
-      "fit_reasons": [
-        "🎯 Rolle: Programmsteuerung, Inhalt PMO/Process Excellence (+22)",
-        "🔧 Fachgebiet: Konstruktion/CAD, KI/Automatisierung (+8)",
-        "📍 München/Umland (+15)",
-        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
       ],
       "fit_ko": [],
       "fit_basis": "volltext"
@@ -2540,45 +2589,6 @@
         "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
       ],
       "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "personio:pmx",
-      "url": "https://pmx.jobs.personio.de/job/2861034?language=de",
-      "title": "Entwicklungsingenieur Fahrzeugkomponenten (m/w/d)",
-      "company": "pmX",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T12:55:58.232808",
-      "is_new": false,
-      "score": 35,
-      "score_reasons": [
-        "🚗 fahrzeug (+10)",
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [
-        {
-          "source": "xing",
-          "url": "https://www.xing.com/jobs/muenchen-entwicklungsingenieur-fahrzeugkomponenten-158814912"
-        }
-      ],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "address_city": "70372 Stuttgart",
-      "jd_quelle": "api:personio",
-      "jd_len": 1246,
-      "fit": 59,
-      "fit_reasons": [
-        "🎯 Rolle: Entwicklung/Konstruktion (+16)",
-        "🔧 Fachgebiet: Automotive/Fahrzeug, Konstruktion/CAD, Gesamtfahrzeug/Package, Maschinenbau, Lieferantensteuerung (+30)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [
-        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
-      ],
       "fit_basis": "volltext"
     },
     {
@@ -2777,6 +2787,40 @@
       "fit_basis": "volltext"
     },
     {
+      "source": "jobware",
+      "url": "https://www.jobware.de/job/projektleiter-elektrotechnik-m-w-d-065401665",
+      "title": "Projektleiter Elektrotechnik (m/w/d)",
+      "company": "My Humancapital GmbH",
+      "location": "München (DE)",
+      "description": "",
+      "remote": false,
+      "first_seen": "2026-12-02T10:32:32.073534",
+      "is_new": false,
+      "score": 41,
+      "score_reasons": [
+        "🎯 projektleiter (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "kennziffer": "19613-4625-S",
+      "jd_quelle": "seite",
+      "jd_len": 6034,
+      "fit": 35,
+      "fit_reasons": [
+        "🎯 Rolle: Projektleitung (+18)",
+        "🔧 Fachgebiet: KI/Automatisierung (+2)",
+        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
+        "📍 München/Umland (+15)",
+        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
       "source": "xing",
       "url": "https://excellence.ag/jobs/VP-107409/Projektleiter%20Elektrotechnik%20(m%2Fw%2Fd)%20Mittel-%20und%20Niederspannung/M%C3%BCnchen",
       "title": "Projektleiter Elektrotechnik (m/w/d) Mittel- und Niederspannung",
@@ -2808,40 +2852,6 @@
       "fit_reasons": [
         "🎯 Rolle: Projektleitung, Inhalt Produktentwicklung (+24)",
         "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
-        "📍 München/Umland (+15)",
-        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "jobware",
-      "url": "https://www.jobware.de/job/projektleiter-elektrotechnik-m-w-d-065401665",
-      "title": "Projektleiter Elektrotechnik (m/w/d)",
-      "company": "My Humancapital GmbH",
-      "location": "München (DE)",
-      "description": "",
-      "remote": false,
-      "first_seen": "2026-12-02T10:32:32.073534",
-      "is_new": false,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektleiter (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "kennziffer": "19613-4625-S",
-      "jd_quelle": "seite",
-      "jd_len": 6034,
-      "fit": 35,
-      "fit_reasons": [
-        "🎯 Rolle: Projektleitung (+18)",
-        "🔧 Fachgebiet: KI/Automatisierung (+2)",
         "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
         "📍 München/Umland (+15)",
         "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
@@ -3160,44 +3170,6 @@
     },
     {
       "source": "xing",
-      "url": "https://messemuenchen.wd103.myworkdayjobs.com/de-DE/messe/job/Mnchen/Engineering---Project-Manager-ELT_JR100054",
-      "title": "Engineering Project Manager ELT (m/w/d)",
-      "company": "Messe München GmbH",
-      "location": "München",
-      "description": "locations München time type Voll-/Teilzeit posted on Vor mehr als 30 Tagen ausgeschrieben job requisition id JR100054 Ein optimal betriebenes und instandgehaltenes Messegelände ist eine Grundvoraussetzung für die erfolgreiche Durchführung von Messen und Veranstaltungen. Die Messe München investiert dabei laufend in die Erneuerung der Anlagentechnik und richtet dabei den Fokus auf besonders energieeffiziente, nachhaltige und klimaneutrale Technik. Das klingt genau nach dem Bereich, in dem Sie tätig sein möchten? Dann unterstützen Sie uns in unserem Zentralbereich Bau und Technik! Wir freuen uns",
-      "remote": false,
-      "first_seen": "2026-12-02T06:19:51.852952",
-      "is_new": false,
-      "score": 41,
-      "score_reasons": [
-        "🎯 project manager (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "portal_url": "https://www.xing.com/jobs/muenchen-engineering-project-manager-elt-156971371",
-      "link_chain": [
-        "https://www.xing.com/jobs/muenchen-engineering-project-manager-elt-156971371",
-        "https://messemuenchen.wd103.myworkdayjobs.com/de-DE/messe/job/Mnchen/Engineering---Project-Manager-ELT_JR100054?utm_source=xing.com"
-      ],
-      "final_link": true,
-      "final_link_note": "xing/applyUrl",
-      "verified": true,
-      "verify_status": "ok-spa",
-      "jd_len": 115,
-      "fit": 30,
-      "fit_reasons": [
-        "🎯 Rolle: PM Entwicklung/R&D (+30)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [
-        "Rolle: Bau/TGA"
-      ],
-      "fit_basis": "beschreibung"
-    },
-    {
-      "source": "xing",
       "url": "https://messemuenchen.wd103.myworkdayjobs.com/messe/job/Mnchen/Engineering---Project-Manager-ELT_JR100054",
       "title": "Engineering & Project Manager ELT (Meister / Ingenieur der Elektrotechnik) (m/w/d)",
       "company": "Messe München GmbH",
@@ -3234,6 +3206,44 @@
         "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
         "📍 München/Umland (+15)",
         "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
+      ],
+      "fit_ko": [
+        "Rolle: Bau/TGA"
+      ],
+      "fit_basis": "beschreibung"
+    },
+    {
+      "source": "xing",
+      "url": "https://messemuenchen.wd103.myworkdayjobs.com/de-DE/messe/job/Mnchen/Engineering---Project-Manager-ELT_JR100054",
+      "title": "Engineering Project Manager ELT (m/w/d)",
+      "company": "Messe München GmbH",
+      "location": "München",
+      "description": "locations München time type Voll-/Teilzeit posted on Vor mehr als 30 Tagen ausgeschrieben job requisition id JR100054 Ein optimal betriebenes und instandgehaltenes Messegelände ist eine Grundvoraussetzung für die erfolgreiche Durchführung von Messen und Veranstaltungen. Die Messe München investiert dabei laufend in die Erneuerung der Anlagentechnik und richtet dabei den Fokus auf besonders energieeffiziente, nachhaltige und klimaneutrale Technik. Das klingt genau nach dem Bereich, in dem Sie tätig sein möchten? Dann unterstützen Sie uns in unserem Zentralbereich Bau und Technik! Wir freuen uns",
+      "remote": false,
+      "first_seen": "2026-12-02T06:19:51.852952",
+      "is_new": false,
+      "score": 41,
+      "score_reasons": [
+        "🎯 project manager (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "portal_url": "https://www.xing.com/jobs/muenchen-engineering-project-manager-elt-156971371",
+      "link_chain": [
+        "https://www.xing.com/jobs/muenchen-engineering-project-manager-elt-156971371",
+        "https://messemuenchen.wd103.myworkdayjobs.com/de-DE/messe/job/Mnchen/Engineering---Project-Manager-ELT_JR100054?utm_source=xing.com"
+      ],
+      "final_link": true,
+      "final_link_note": "xing/applyUrl",
+      "verified": true,
+      "verify_status": "ok-spa",
+      "jd_len": 115,
+      "fit": 30,
+      "fit_reasons": [
+        "🎯 Rolle: PM Entwicklung/R&D (+30)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "📍 München/Umland (+15)"
       ],
       "fit_ko": [
         "Rolle: Bau/TGA"
@@ -3654,38 +3664,6 @@
     },
     {
       "source": "workday:Carl Zeiss Meditec",
-      "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Mnchen/ZDP-Business-Information-Security-Officer--m-w-x-_JR_1054133-2",
-      "workday_site": "External",
-      "title": "ZDP Business Information Security Officer (m/w/x)",
-      "company": "Carl Zeiss Meditec",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T06:19:51.852952",
-      "is_new": false,
-      "score": 25,
-      "score_reasons": [
-        "📍 münchen (+25)"
-      ],
-      "category": "pharma",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "jd_quelle": "api:workday",
-      "jd_len": 2542,
-      "fit": 13,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: KI/Automatisierung (+2)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [
-        "Studium gefordert, nicht geöffnet"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "workday:Carl Zeiss Meditec",
       "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Mnchen/Program-Manager-Business---Ecosystems-Lifesciences--m-w-x-_JR_1054473-1",
       "workday_site": "External",
       "title": "Program Manager Digital Business Innovation (m/w/x)",
@@ -3708,6 +3686,70 @@
       "fit": 25,
       "fit_reasons": [
         "🎯 Rolle: Programmsteuerung (+16)",
+        "🔧 Fachgebiet: KI/Automatisierung (+2)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [
+        "Studium gefordert, nicht geöffnet"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "workday:Carl Zeiss Meditec",
+      "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Mnchen/Program-Manager---Business---Ecosystems-Lifesciences--f-m-x-_JR_1050494-1",
+      "workday_site": "External",
+      "title": "Program Manager - Business & Ecosystems Lifesciences (f/m/x)",
+      "company": "Carl Zeiss Meditec",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-12-02T06:19:51.852952",
+      "is_new": false,
+      "score": 25,
+      "score_reasons": [
+        "📍 münchen (+25)"
+      ],
+      "category": "pharma",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok-spa",
+      "jd_quelle": "api:workday",
+      "jd_len": 2866,
+      "fit": 25,
+      "fit_reasons": [
+        "🎯 Rolle: Programmsteuerung (+16)",
+        "🔧 Fachgebiet: KI/Automatisierung (+2)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [
+        "Studium gefordert, nicht geöffnet"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "workday:Carl Zeiss Meditec",
+      "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Mnchen/ZDP-Business-Information-Security-Officer--m-w-x-_JR_1054133-2",
+      "workday_site": "External",
+      "title": "ZDP Business Information Security Officer (m/w/x)",
+      "company": "Carl Zeiss Meditec",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-12-02T06:19:51.852952",
+      "is_new": false,
+      "score": 25,
+      "score_reasons": [
+        "📍 münchen (+25)"
+      ],
+      "category": "pharma",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok-spa",
+      "jd_quelle": "api:workday",
+      "jd_len": 2542,
+      "fit": 13,
+      "fit_reasons": [
+        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
         "🔧 Fachgebiet: KI/Automatisierung (+2)",
         "📍 München/Umland (+15)"
       ],
@@ -3745,38 +3787,6 @@
         "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
       ],
       "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "workday:Carl Zeiss Meditec",
-      "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Mnchen/Program-Manager---Business---Ecosystems-Lifesciences--f-m-x-_JR_1050494-1",
-      "workday_site": "External",
-      "title": "Program Manager - Business & Ecosystems Lifesciences (f/m/x)",
-      "company": "Carl Zeiss Meditec",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-12-02T06:19:51.852952",
-      "is_new": false,
-      "score": 25,
-      "score_reasons": [
-        "📍 münchen (+25)"
-      ],
-      "category": "pharma",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "jd_quelle": "api:workday",
-      "jd_len": 2866,
-      "fit": 25,
-      "fit_reasons": [
-        "🎯 Rolle: Programmsteuerung (+16)",
-        "🔧 Fachgebiet: KI/Automatisierung (+2)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [
-        "Studium gefordert, nicht geöffnet"
-      ],
       "fit_basis": "volltext"
     },
     {
@@ -4231,6 +4241,7 @@
       "final_link": true,
       "verified": true,
       "verify_status": "ok",
+      "address_city": "90518 Altdorf",
       "kennziffer": "10001-1003777532-S",
       "jd_quelle": "seite",
       "jd_len": 7139,
@@ -4703,7 +4714,7 @@
       "alt_sources": [],
       "final_link": true,
       "verified": true,
-      "verify_status": "ok-spa",
+      "verify_status": "ok-suche+cache",
       "address_city": "80686 München",
       "clean_company": "TÜV SÜD AG",
       "final_link_note": "stepstone-direktbewerbung",
@@ -4918,44 +4929,6 @@
     },
     {
       "source": "bundesagentur",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003736327-S",
-      "title": "Projektleitung Hohlraum- und Doppelboden (m/w/d) in München",
-      "company": "TM Ausbau GmbH Hauptverwaltung",
-      "location": "München",
-      "description": "",
-      "salary": "",
-      "homeoffice": false,
-      "first_seen": "2026-12-01T12:38:53.847561",
-      "is_new": false,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektleitung (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_street": "Landsberger Str. 90",
-      "address_city": "80339 München",
-      "kennziffer": "10001-1003736327-S",
-      "clean_company": "TM Ausbau GmbH Hauptverwaltung",
-      "jd_quelle": "api:arbeitsagentur",
-      "jd_len": 2015,
-      "fit": 33,
-      "fit_reasons": [
-        "🎯 Rolle: Projektleitung (+18)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
-        "📍 München/Umland (+15)",
-        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "bundesagentur",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15924-52383DIB661HHS25-S",
       "title": "Planungsprojektleiter (m/w/d) Trinkwasser",
       "company": "serviceline Personal-Management Münch.GmbH &Co.KG",
@@ -4993,6 +4966,77 @@
     },
     {
       "source": "jobware",
+      "url": "https://www.jobware.de/job/projektmanager-it-erstausstattung-m-w-d-065258086",
+      "title": "Projektmanager IT Erstausstattung (m/w/d)",
+      "company": "Hays Professional Solutions GmbH",
+      "location": "München (DE)",
+      "description": "",
+      "remote": false,
+      "first_seen": "2026-12-01T12:38:53.847561",
+      "is_new": false,
+      "score": 41,
+      "score_reasons": [
+        "🎯 projektmanager (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "kennziffer": "13319-902982/1",
+      "jd_quelle": "seite",
+      "jd_len": 6503,
+      "fit": 25,
+      "fit_reasons": [
+        "🎯 Rolle: Projektmanagement (+18)",
+        "🔧 Fachgebiet: KI/Automatisierung (+2)",
+        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003736327-S",
+      "title": "Projektleitung Hohlraum- und Doppelboden (m/w/d) in München",
+      "company": "TM Ausbau GmbH Hauptverwaltung",
+      "location": "München",
+      "description": "",
+      "salary": "",
+      "homeoffice": false,
+      "first_seen": "2026-12-01T12:38:53.847561",
+      "is_new": false,
+      "score": 41,
+      "score_reasons": [
+        "🎯 projektleitung (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_street": "Landsberger Str. 90",
+      "address_city": "80339 München",
+      "kennziffer": "10001-1003736327-S",
+      "clean_company": "TM Ausbau GmbH Hauptverwaltung",
+      "jd_quelle": "api:arbeitsagentur",
+      "jd_len": 2015,
+      "fit": 33,
+      "fit_reasons": [
+        "🎯 Rolle: Projektleitung (+18)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
+        "📍 München/Umland (+15)",
+        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "jobware",
       "url": "https://www.jobware.de/job/projektleiter-in-elektrotechnik-m-w-d-063782563",
       "title": "Projektleiter:in Elektrotechnik (m/w/d)",
       "company": "john becker ingenieure GmbH & Co. KG",
@@ -5021,39 +5065,6 @@
         "⛔ Fremdgebiet: Energiewirtschaft/Netze, Bau/TGA/Immobilien (−20)",
         "📍 München/Umland (+15)",
         "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "jobware",
-      "url": "https://www.jobware.de/job/projektmanager-it-erstausstattung-m-w-d-065258086",
-      "title": "Projektmanager IT Erstausstattung (m/w/d)",
-      "company": "Hays Professional Solutions GmbH",
-      "location": "München (DE)",
-      "description": "",
-      "remote": false,
-      "first_seen": "2026-12-01T12:38:53.847561",
-      "is_new": false,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektmanager (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "kennziffer": "13319-902982/1",
-      "jd_quelle": "seite",
-      "jd_len": 6503,
-      "fit": 25,
-      "fit_reasons": [
-        "🎯 Rolle: Projektmanagement (+18)",
-        "🔧 Fachgebiet: KI/Automatisierung (+2)",
-        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
-        "📍 München/Umland (+15)"
       ],
       "fit_ko": [],
       "fit_basis": "volltext"
@@ -5148,40 +5159,6 @@
       "fit_basis": "volltext"
     },
     {
-      "source": "dvinci:SÜSS MicroTec",
-      "url": "https://career.suss.com/de/jobs/971/senior-manager-tax-mfd",
-      "title": "Senior Manager Tax (m/f/d)",
-      "company": "SÜSS MicroTec",
-      "location": "Garching bei München Garching bei München",
-      "description": "<ul>     <li>Koordination und Überwachung der steuerlichen Erklärungs- und Meldepflichten der Konzerngesellschaften sowie Sicherstellung der Einhaltung relevanter Fristen.<br></li>     <li>Fachlicher Review und Qualitätssicherung extern erstellter Steuererklärungen.<br></li>     <li> Erstellung und Review von Umsatzsteuervoranmeldungen sowie Umsatzsteuerjahreserklärungen der deutschen Gesellschaften unter Berücksichtigung der umsatzsteuerlichen Organschaft.</li>     <li> Bearbeitung nationaler und internationaler Umsatzsteuerfragestellungen im Tagesgeschäft.<br></li>     <li> Vorbereitung und Unterstützung bei der Erstellung von Körperschaft- und Gewerbesteuererklärungen sowie Review extern erstellter Körperschaft- und Gewerbesteuererklärungen.<br></li>     <li> Quartalsweise Berechnung laufender und latenter Steuern der deutschen Gesellschaften sowie Review internationaler Tax Packages und Unterstützung des Konzernsteuerreportings nach IAS 12.<br></li>     <li> Weiterentwicklung konzernweiter Steuerprozesse und Kontrollen sowie Überwachung ihrer Umsetzung im Rahmen des steuerlichen internen Kontrollsystems (IKS) sowie Mitarbeit am Tax Manual.</li>     <li>Unterstützung bei der steuerlichen Beurteilung grenzüberschreitender Geschäftsvorfälle sowie Mitarbeit an der Weiterentwicklung und Umsetzung konzernweiter Verrechnungspreisrichtlinien einschließlich der Verrechnungspreisdokumentation. </li>     <li>Abstimmung mit internationalen Gesellschaften und externen Steuerberatern s",
-      "first_seen": "2026-12-01T12:38:53.847561",
-      "is_new": false,
-      "score": 25,
-      "score_reasons": [
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_street": "Schleissheimer Straße 90",
-      "address_city": "85748 Garching bei München",
-      "clean_company": "SUSS MicroTec",
-      "jd_quelle": "seite",
-      "jd_len": 4927,
-      "fit": 21,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Gesamtfahrzeug/Package, Hardware (+8)",
-        "⛔ Fremdgebiet: Finanzen/Versicherung (−10)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
       "source": "bundesagentur",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1085-1-S",
       "title": "Program Manager E-Mobility Projects (m/w/d)",
@@ -5221,6 +5198,40 @@
       "fit_ko": [
         "Disziplinarische Führung (Andy will fachlich steuern)"
       ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "dvinci:SÜSS MicroTec",
+      "url": "https://career.suss.com/de/jobs/971/senior-manager-tax-mfd",
+      "title": "Senior Manager Tax (m/f/d)",
+      "company": "SÜSS MicroTec",
+      "location": "Garching bei München Garching bei München",
+      "description": "<ul>     <li>Koordination und Überwachung der steuerlichen Erklärungs- und Meldepflichten der Konzerngesellschaften sowie Sicherstellung der Einhaltung relevanter Fristen.<br></li>     <li>Fachlicher Review und Qualitätssicherung extern erstellter Steuererklärungen.<br></li>     <li> Erstellung und Review von Umsatzsteuervoranmeldungen sowie Umsatzsteuerjahreserklärungen der deutschen Gesellschaften unter Berücksichtigung der umsatzsteuerlichen Organschaft.</li>     <li> Bearbeitung nationaler und internationaler Umsatzsteuerfragestellungen im Tagesgeschäft.<br></li>     <li> Vorbereitung und Unterstützung bei der Erstellung von Körperschaft- und Gewerbesteuererklärungen sowie Review extern erstellter Körperschaft- und Gewerbesteuererklärungen.<br></li>     <li> Quartalsweise Berechnung laufender und latenter Steuern der deutschen Gesellschaften sowie Review internationaler Tax Packages und Unterstützung des Konzernsteuerreportings nach IAS 12.<br></li>     <li> Weiterentwicklung konzernweiter Steuerprozesse und Kontrollen sowie Überwachung ihrer Umsetzung im Rahmen des steuerlichen internen Kontrollsystems (IKS) sowie Mitarbeit am Tax Manual.</li>     <li>Unterstützung bei der steuerlichen Beurteilung grenzüberschreitender Geschäftsvorfälle sowie Mitarbeit an der Weiterentwicklung und Umsetzung konzernweiter Verrechnungspreisrichtlinien einschließlich der Verrechnungspreisdokumentation. </li>     <li>Abstimmung mit internationalen Gesellschaften und externen Steuerberatern s",
+      "first_seen": "2026-12-01T12:38:53.847561",
+      "is_new": false,
+      "score": 25,
+      "score_reasons": [
+        "📍 münchen (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_street": "Schleissheimer Straße 90",
+      "address_city": "85748 Garching bei München",
+      "clean_company": "SUSS MicroTec",
+      "jd_quelle": "seite",
+      "jd_len": 4927,
+      "fit": 21,
+      "fit_reasons": [
+        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
+        "🔧 Fachgebiet: Gesamtfahrzeug/Package, Hardware (+8)",
+        "⛔ Fremdgebiet: Finanzen/Versicherung (−10)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+      ],
+      "fit_ko": [],
       "fit_basis": "volltext"
     },
     {
@@ -6116,7 +6127,7 @@
       "final_link": true,
       "verified": true,
       "verify_status": "ok",
-      "address_city": "76133 Karlsruhe",
+      "address_city": "90518 Altdorf",
       "kennziffer": "10001-1001729946-S",
       "jd_quelle": "seite",
       "jd_len": 9012,
@@ -6222,19 +6233,19 @@
       "alt_sources": [
         {
           "source": "sf:MAN Truck & Bus",
-          "url": "https://jobs.man.eu/job/München-Product-Owner-Data-&-AI-(wmd)-AI-Impact-Accelerator-80995/1460555933/"
-        },
-        {
-          "source": "sf:MAN Truck & Bus",
-          "url": "https://jobs.man.eu/job/München-Product-Owner-Data-&-AI-(wmd)-AI-Impact-Accelerator-80995/1458393233/"
-        },
-        {
-          "source": "sf:MAN Truck & Bus",
           "url": "https://jobs.man.eu/job/München-Product-Owner-Data-&-AI-(wmd)-AI-Impact-Accelerator-80995/1458392133/"
         },
         {
           "source": "sf:MAN Truck & Bus",
           "url": "https://jobs.man.eu/job/München-Product-Owner-Data-&-AI-(wmd)-AI-Impact-Accelerator-80995/1460570633/"
+        },
+        {
+          "source": "sf:MAN Truck & Bus",
+          "url": "https://jobs.man.eu/job/München-Product-Owner-Data-&-AI-(wmd)-AI-Impact-Accelerator-80995/1460555933/"
+        },
+        {
+          "source": "sf:MAN Truck & Bus",
+          "url": "https://jobs.man.eu/job/München-Product-Owner-Data-&-AI-(wmd)-AI-Impact-Accelerator-80995/1458393233/"
         }
       ],
       "final_link": true,
@@ -6380,43 +6391,6 @@
         "Studium gefordert, nicht geöffnet",
         "Promotion gefordert"
       ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "bundesagentur",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003816323-S",
-      "title": "Projektleiter (m/w/d) - IGK München",
-      "company": "POLYGON Deutschland GmbH",
-      "location": "Feldkirchen, Kreis München",
-      "description": "",
-      "salary": "",
-      "homeoffice": false,
-      "first_seen": "2026-11-30T12:37:45.929726",
-      "is_new": false,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektleiter (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_street": "Kapellenstraße 13",
-      "address_city": "85622 Feldkirchen",
-      "kennziffer": "2026-439",
-      "clean_company": "POLYGON Deutschland GmbH",
-      "jd_quelle": "api:arbeitsagentur",
-      "jd_len": 1617,
-      "fit": 43,
-      "fit_reasons": [
-        "🎯 Rolle: Projektleitung (+18)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "📍 München/Umland (+15)",
-        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
-      ],
-      "fit_ko": [],
       "fit_basis": "volltext"
     },
     {
@@ -7051,42 +7025,6 @@
     },
     {
       "source": "bundesagentur",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17628-44581674-1118-S",
-      "title": "Projektleiter (w/m/d)",
-      "company": "Apleona GmbH",
-      "location": "München",
-      "description": "",
-      "salary": "",
-      "homeoffice": false,
-      "first_seen": "2026-11-29T16:25:32.724279",
-      "is_new": false,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektleiter (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "80992 München",
-      "clean_company": "Apleona GmbH",
-      "jd_quelle": "api:arbeitsagentur",
-      "jd_len": 3263,
-      "fit": 27,
-      "fit_reasons": [
-        "🎯 Rolle: Projektleitung (+18)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "bundesagentur",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003993689-S",
       "title": "Projektleiter Elektro / Sonderprojekte (m/w/d)",
       "company": "Leadec B.V. & Co. KG HV VIKI Garching",
@@ -7117,6 +7055,42 @@
         "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
         "📍 München/Umland (+15)",
         "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17628-44581674-1118-S",
+      "title": "Projektleiter (w/m/d)",
+      "company": "Apleona GmbH",
+      "location": "München",
+      "description": "",
+      "salary": "",
+      "homeoffice": false,
+      "first_seen": "2026-11-29T16:25:32.724279",
+      "is_new": false,
+      "score": 41,
+      "score_reasons": [
+        "🎯 projektleiter (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "80992 München",
+      "clean_company": "Apleona GmbH",
+      "jd_quelle": "api:arbeitsagentur",
+      "jd_len": 3263,
+      "fit": 27,
+      "fit_reasons": [
+        "🎯 Rolle: Projektleitung (+18)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
       ],
       "fit_ko": [],
       "fit_basis": "volltext"
@@ -8499,6 +8473,46 @@
     },
     {
       "source": "xing",
+      "url": "https://www.xing.com/jobs/taufkirchen-projektmanager-159391394",
+      "title": "Projektmanager (m/w/d)",
+      "company": "Hays Professional Solutions GmbH",
+      "location": "Taufkirchen",
+      "description": "Der Kunde ist ein international tätiges Technologieunternehmen mit einem der größten Entwicklungs- und Innovationsstandorte im Süden Münchens. In interdisziplinären Teams werden anspruchsvolle Produkte und Lösungen für nationale und internationale Märkte entwickelt, industrialisiert und betreut. Der Standort Taufkirchen zeichnet sich durch eine hohe technische Expertise, moderne Arbeitsmethoden und ein innovatives Projektumfeld aus Ihre Vorteile: Spannende Projekte im Umfeld moderner Technologien Interdisziplinäre Zusammenarbeit mit Experten aus Engineering, Finance, Sourcing, Quality, Product",
+      "remote": false,
+      "first_seen": "2026-11-27T11:24:15.028653",
+      "is_new": false,
+      "score": 32,
+      "score_reasons": [
+        "🎯 projektmanager (+16)",
+        "📍 taufkirchen (+16)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "portal_url": "https://www.xing.com/jobs/taufkirchen-projektmanager-159391394",
+      "link_chain": [
+        "https://www.xing.com/jobs/taufkirchen-projektmanager-159391394"
+      ],
+      "final_link": true,
+      "final_link_note": "xing-direktbewerbung",
+      "verified": true,
+      "verify_status": "ok",
+      "address_street": "Lilli-Palmer-Straße",
+      "address_city": "82024 Taufkirchen",
+      "clean_company": "Hays Professional Solutions GmbH",
+      "jd_quelle": "seite",
+      "jd_len": 2657,
+      "fit": 42,
+      "fit_reasons": [
+        "🎯 Rolle: Projektmanagement (+18)",
+        "🔧 Fachgebiet: Serie/Industrialisierung (+5)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "xing",
       "url": "https://www.aplitrak.com/?adid=Q2xhdWRpYS5QZXJsLjExMTAyLjc4NzhAYWtrb2Rpcy5hcGxpdHJhay5jb20",
       "title": "Projektleiter (m/w/d) Produktindustialisierung",
       "company": "Akkodis Germany Tech Experts GmbH",
@@ -8539,46 +8553,6 @@
       ],
       "fit_ko": [],
       "fit_basis": "beschreibung"
-    },
-    {
-      "source": "xing",
-      "url": "https://www.xing.com/jobs/taufkirchen-projektmanager-159391394",
-      "title": "Projektmanager (m/w/d)",
-      "company": "Hays Professional Solutions GmbH",
-      "location": "Taufkirchen",
-      "description": "Der Kunde ist ein international tätiges Technologieunternehmen mit einem der größten Entwicklungs- und Innovationsstandorte im Süden Münchens. In interdisziplinären Teams werden anspruchsvolle Produkte und Lösungen für nationale und internationale Märkte entwickelt, industrialisiert und betreut. Der Standort Taufkirchen zeichnet sich durch eine hohe technische Expertise, moderne Arbeitsmethoden und ein innovatives Projektumfeld aus Ihre Vorteile: Spannende Projekte im Umfeld moderner Technologien Interdisziplinäre Zusammenarbeit mit Experten aus Engineering, Finance, Sourcing, Quality, Product",
-      "remote": false,
-      "first_seen": "2026-11-27T11:24:15.028653",
-      "is_new": false,
-      "score": 32,
-      "score_reasons": [
-        "🎯 projektmanager (+16)",
-        "📍 taufkirchen (+16)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "portal_url": "https://www.xing.com/jobs/taufkirchen-projektmanager-159391394",
-      "link_chain": [
-        "https://www.xing.com/jobs/taufkirchen-projektmanager-159391394"
-      ],
-      "final_link": true,
-      "final_link_note": "xing-direktbewerbung",
-      "verified": true,
-      "verify_status": "ok",
-      "address_street": "Lilli-Palmer-Straße",
-      "address_city": "82024 Taufkirchen",
-      "clean_company": "Hays Professional Solutions GmbH",
-      "jd_quelle": "seite",
-      "jd_len": 2657,
-      "fit": 42,
-      "fit_reasons": [
-        "🎯 Rolle: Projektmanagement (+18)",
-        "🔧 Fachgebiet: Serie/Industrialisierung (+5)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
     },
     {
       "source": "xing",
@@ -9177,45 +9151,6 @@
     },
     {
       "source": "xing",
-      "url": "https://www.xing.com/jobs/muenchen-projektleiter-elektrotechnik-muenchen-152567297",
-      "title": "Projektleiter Elektrotechnik (m/w/d) München",
-      "company": "Rocksolid Personalvermittlung GmbH",
-      "location": "München",
-      "description": "ausgezeichnetes Gehalt 75.000 - 85.000€ - Firmenwagen inkl. Privatnutzung - Weiterentwicklungsmöglichkeiten - Lokale Projekte Gebiet: München Arbeitgeberbeschreibung: Sie suchen die perfekte Mischung aus Büroarbeit und Einsätzen vor Ort im Großraum München ? Unser Kunde ist ein etabliertes, mittelständisches Unternehmen im Schaltanlagenbau und in der Energieverteilung mit jahrzehntelanger Erfahrung in der Elektrotechnik. Neben klassischen Lösungen setzt das Unternehmen verstärkt auf zukunftsorientierte Themen wie Energiemonitoring, Photovoltaik und Elektromobilität. Als Projektleiter Elektrote",
-      "remote": false,
-      "first_seen": "2026-11-25T19:23:06.134286",
-      "is_new": false,
-      "score": 41,
-      "score_reasons": [
-        "🎯 projektleiter (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "portal_url": "https://www.xing.com/jobs/muenchen-projektleiter-elektrotechnik-muenchen-152567297",
-      "link_chain": [
-        "https://www.xing.com/jobs/muenchen-projektleiter-elektrotechnik-muenchen-152567297"
-      ],
-      "final_link": true,
-      "final_link_note": "xing-direktbewerbung",
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "München",
-      "clean_company": "Rocksolid Personalvermittlung GmbH",
-      "jd_quelle": "seite",
-      "jd_len": 3010,
-      "fit": 27,
-      "fit_reasons": [
-        "🎯 Rolle: Projektleitung (+18)",
-        "🔧 Fachgebiet: E-Mobilitaet (+4)",
-        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "xing",
       "url": "https://www.xing.com/jobs/muenchen-projektleiter-elektrotechnik-muenchen-159256367",
       "title": "Projektleiter Elektrotechnik (m/w/d) - München",
       "company": "Personalbude GmbH",
@@ -9249,6 +9184,45 @@
         "🔧 Fachgebiet: Konstruktion/CAD (+6)",
         "📍 München/Umland (+15)",
         "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "xing",
+      "url": "https://www.xing.com/jobs/muenchen-projektleiter-elektrotechnik-muenchen-152567297",
+      "title": "Projektleiter Elektrotechnik (m/w/d) München",
+      "company": "Rocksolid Personalvermittlung GmbH",
+      "location": "München",
+      "description": "ausgezeichnetes Gehalt 75.000 - 85.000€ - Firmenwagen inkl. Privatnutzung - Weiterentwicklungsmöglichkeiten - Lokale Projekte Gebiet: München Arbeitgeberbeschreibung: Sie suchen die perfekte Mischung aus Büroarbeit und Einsätzen vor Ort im Großraum München ? Unser Kunde ist ein etabliertes, mittelständisches Unternehmen im Schaltanlagenbau und in der Energieverteilung mit jahrzehntelanger Erfahrung in der Elektrotechnik. Neben klassischen Lösungen setzt das Unternehmen verstärkt auf zukunftsorientierte Themen wie Energiemonitoring, Photovoltaik und Elektromobilität. Als Projektleiter Elektrote",
+      "remote": false,
+      "first_seen": "2026-11-25T19:23:06.134286",
+      "is_new": false,
+      "score": 41,
+      "score_reasons": [
+        "🎯 projektleiter (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "portal_url": "https://www.xing.com/jobs/muenchen-projektleiter-elektrotechnik-muenchen-152567297",
+      "link_chain": [
+        "https://www.xing.com/jobs/muenchen-projektleiter-elektrotechnik-muenchen-152567297"
+      ],
+      "final_link": true,
+      "final_link_note": "xing-direktbewerbung",
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "München",
+      "clean_company": "Rocksolid Personalvermittlung GmbH",
+      "jd_quelle": "seite",
+      "jd_len": 3010,
+      "fit": 27,
+      "fit_reasons": [
+        "🎯 Rolle: Projektleitung (+18)",
+        "🔧 Fachgebiet: E-Mobilitaet (+4)",
+        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
+        "📍 München/Umland (+15)"
       ],
       "fit_ko": [],
       "fit_basis": "volltext"
@@ -9314,7 +9288,7 @@
       "alt_sources": [],
       "final_link": true,
       "verified": true,
-      "verify_status": "ok-suche+cache",
+      "verify_status": "ok-spa",
       "address_street": "Dr.-Gustav-Adolph-Straße 3",
       "address_city": "82049 Pullach",
       "kennziffer": "T/26/46",
@@ -9386,7 +9360,7 @@
       "alt_sources": [],
       "final_link": true,
       "verified": true,
-      "verify_status": "ok-spa",
+      "verify_status": "ok-suche+cache",
       "address_street": "München",
       "address_city": "München",
       "clean_company": "The Exploration Company GmbH",
@@ -9465,7 +9439,7 @@
       "alt_sources": [],
       "final_link": true,
       "verified": true,
-      "verify_status": "ok-spa",
+      "verify_status": "ok-suche+cache",
       "address_street": "Atelierstraße 14",
       "address_city": "81671 München",
       "clean_company": "Encory GmbH",
@@ -10076,7 +10050,7 @@
       "verified": true,
       "verify_status": "ok",
       "jd_quelle": "seite",
-      "jd_len": 1202,
+      "jd_len": 1198,
       "fit": 33,
       "fit_reasons": [
         "🎯 Rolle: Projektleitung (+18)",
@@ -10585,6 +10559,46 @@
       "fit_basis": "volltext"
     },
     {
+      "source": "sf:MAN Truck & Bus",
+      "url": "https://jobs.man.eu/job/München-Entwicklungsingenieur-Hardware-für-Bordnetzkomponenten-(wmd)-80995/1448904333/",
+      "title": "Entwicklungsingenieur Hardware für Bordnetzkomponenten (wmd)",
+      "company": "MAN Truck & Bus",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-11-20T15:05:43.519159",
+      "is_new": false,
+      "score": 41,
+      "score_reasons": [
+        "🎯 bordnetz (+16)",
+        "📍 münchen (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "bewerbung": {
+        "status": "absage",
+        "stelle": "Validierungsingenieur Gesamtfahrzeug - Sonderfahrzeuge",
+        "datum": "2026-09-25",
+        "gleiche_stelle": false
+      },
+      "jd_quelle": "seite",
+      "jd_len": 6494,
+      "fit": 68,
+      "fit_reasons": [
+        "🎯 Rolle: Entwicklung/Konstruktion, Inhalt Validierung/Erprobung (+22)",
+        "🔧 Fachgebiet: Automotive/Fahrzeug, E/E-Architektur, Robotik/Mechatronik, Anforderungen, Hardware (+35)",
+        "📍 München/Umland (+15)",
+        "✅ Kernrolle + Fachgebiet passen zusammen (+10)"
+      ],
+      "fit_ko": [
+        "Studium gefordert, nicht geöffnet",
+        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
       "source": "sf:Capgemini",
       "url": "https://careers.capgemini.com/job/Muenchen-Digital-Projektmanager-(wmd)-in-Erlangen/1445725633/",
       "title": "Digital Projektmanager (wmd) in Erlangen",
@@ -10647,46 +10661,6 @@
         "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
       ],
       "fit_ko": [
-        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "sf:MAN Truck & Bus",
-      "url": "https://jobs.man.eu/job/München-Entwicklungsingenieur-Hardware-für-Bordnetzkomponenten-(wmd)-80995/1448904333/",
-      "title": "Entwicklungsingenieur Hardware für Bordnetzkomponenten (wmd)",
-      "company": "MAN Truck & Bus",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-11-20T15:05:43.519159",
-      "is_new": false,
-      "score": 41,
-      "score_reasons": [
-        "🎯 bordnetz (+16)",
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "bewerbung": {
-        "status": "absage",
-        "stelle": "Validierungsingenieur Gesamtfahrzeug - Sonderfahrzeuge",
-        "datum": "2026-09-25",
-        "gleiche_stelle": false
-      },
-      "jd_quelle": "seite",
-      "jd_len": 6494,
-      "fit": 68,
-      "fit_reasons": [
-        "🎯 Rolle: Entwicklung/Konstruktion, Inhalt Validierung/Erprobung (+22)",
-        "🔧 Fachgebiet: Automotive/Fahrzeug, E/E-Architektur, Robotik/Mechatronik, Anforderungen, Hardware (+35)",
-        "📍 München/Umland (+15)",
-        "✅ Kernrolle + Fachgebiet passen zusammen (+10)"
-      ],
-      "fit_ko": [
-        "Studium gefordert, nicht geöffnet",
         "Englisch C1/verhandlungssicher gefordert (Andy B2)"
       ],
       "fit_basis": "volltext"
@@ -11931,6 +11905,38 @@
     },
     {
       "source": "sf:BMW Group",
+      "url": "https://jobs.bmwgroup.com/job/München-Azubi-zum-Kaufmann-für-Digitalisierungsmanagement-(wmx)-Werk-BY-80809/1405375833/",
+      "title": "Azubi zum Kaufmann für Digitalisierungsmanagement (wmx) Werk BY",
+      "company": "BMW Group",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-11-18T08:13:35.767431",
+      "is_new": false,
+      "score": 25,
+      "score_reasons": [
+        "📍 münchen (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "80809 Deutschland",
+      "jd_quelle": "seite",
+      "jd_len": 3644,
+      "fit": 30,
+      "fit_reasons": [
+        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
+        "🔧 Fachgebiet: Automotive/Fahrzeug, MedTech-Geraete (+11)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [
+        "Rolle: Einstiegsrolle"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "sf:BMW Group",
       "url": "https://jobs.bmwgroup.com/job/München-Azubi-zum-Elektroniker-für-Automatisierungstechnik-(wmx)-Werk-25-Plätze-BY-80809/1419798933/",
       "title": "Azubi zum Elektroniker für Automatisierungstechnik (wmx) Werk 25 Plätze BY",
       "company": "BMW Group",
@@ -11987,38 +11993,6 @@
       "fit_reasons": [
         "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
         "🔧 Fachgebiet: Automotive/Fahrzeug (+12)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [
-        "Rolle: Einstiegsrolle"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "sf:BMW Group",
-      "url": "https://jobs.bmwgroup.com/job/München-Azubi-zum-Kaufmann-für-Digitalisierungsmanagement-(wmx)-Werk-BY-80809/1405375833/",
-      "title": "Azubi zum Kaufmann für Digitalisierungsmanagement (wmx) Werk BY",
-      "company": "BMW Group",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-11-18T08:13:35.767431",
-      "is_new": false,
-      "score": 25,
-      "score_reasons": [
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "80809 Deutschland",
-      "jd_quelle": "seite",
-      "jd_len": 3644,
-      "fit": 30,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Automotive/Fahrzeug, MedTech-Geraete (+11)",
         "📍 München/Umland (+15)"
       ],
       "fit_ko": [
@@ -12209,6 +12183,39 @@
     },
     {
       "source": "sf:BMW Group",
+      "url": "https://jobs.bmwgroup.com/job/München-Azubi-zum-Fachinformatiker-für-Daten-und-Prozessanalyse-(wmx)-Werk-BY-80809/1405374433/",
+      "title": "Azubi zum Fachinformatiker für Daten und Prozessanalyse (wmx) Werk BY",
+      "company": "BMW Group",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-11-17T20:36:02.889320",
+      "is_new": false,
+      "score": 25,
+      "score_reasons": [
+        "📍 münchen (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "80809 Deutschland",
+      "jd_quelle": "seite",
+      "jd_len": 3651,
+      "fit": 15,
+      "fit_reasons": [
+        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
+        "🔧 Fachgebiet: Automotive/Fahrzeug (+6)",
+        "⛔ Fremdgebiet: IT-Infrastruktur (−10)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [
+        "Rolle: Einstiegsrolle"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "sf:BMW Group",
       "url": "https://jobs.bmwgroup.com/job/München-Azubi-zum-Werkfeuerwehrmann-(wmx)-Werk-6-Plätze-BY-80809/1420621133/",
       "title": "Azubi zum Werkfeuerwehrmann (wmx) Werk 6 Plätze BY",
       "company": "BMW Group",
@@ -12238,39 +12245,6 @@
       "fit_ko": [
         "Rolle: Einstiegsrolle",
         "Defense: nur ab 100.000 € (Regel 28.07.)"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "sf:BMW Group",
-      "url": "https://jobs.bmwgroup.com/job/München-Azubi-zum-Fachinformatiker-für-Daten-und-Prozessanalyse-(wmx)-Werk-BY-80809/1405374433/",
-      "title": "Azubi zum Fachinformatiker für Daten und Prozessanalyse (wmx) Werk BY",
-      "company": "BMW Group",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-11-17T20:36:02.889320",
-      "is_new": false,
-      "score": 25,
-      "score_reasons": [
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "80809 Deutschland",
-      "jd_quelle": "seite",
-      "jd_len": 3651,
-      "fit": 15,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Automotive/Fahrzeug (+6)",
-        "⛔ Fremdgebiet: IT-Infrastruktur (−10)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [
-        "Rolle: Einstiegsrolle"
       ],
       "fit_basis": "volltext"
     },
@@ -12354,37 +12328,37 @@
     },
     {
       "source": "jobware",
-      "url": "https://www.jobware.de/job/projektleiter-hydraulische-modelle-m-w-d-065106221",
-      "title": "Projektleiter Hydraulische Modelle (m|w|d)",
-      "company": "Björnsen Beratende Ingenieure GmbH",
-      "location": "München (DE)",
+      "url": "https://www.jobware.de/job/prince-2-project-management-practitioner-version-7-064911270",
+      "title": "PRINCE2 Project Management Practitioner (Version 7)",
+      "company": "alfatraining Bildungszentrum GmbH",
+      "location": "Nürnberg, Mittelfranken (DE), Hannover (DE), Karlsruhe, Baden (DE), Bochum (DE), Frankfurt am Main (DE), München (DE), Hamburg (DE), Berlin (DE), Düsseldorf (DE), Stuttgart (DE)",
       "description": "",
       "remote": false,
       "first_seen": "2026-11-17T14:06:30.464575",
       "is_new": false,
       "score": 41,
       "score_reasons": [
-        "🎯 projektleiter (+16)",
+        "🎯 project management (+16)",
         "📍 münchen (+25)"
       ],
-      "category": "pm",
+      "category": "other",
       "alt_sources": [],
       "final_link": true,
       "verified": true,
       "verify_status": "ok",
-      "kennziffer": "10001-1004008520-S",
+      "address_city": "76133 Karlsruhe",
+      "kennziffer": "10001-1000911848-S",
       "jd_quelle": "seite",
-      "jd_len": 5846,
-      "fit": 23,
+      "jd_len": 8474,
+      "fit": 31,
       "fit_reasons": [
-        "🎯 Rolle: Projektleitung (+18)",
-        "🔧 Fachgebiet: Konstruktion/CAD, KI/Automatisierung (+8)",
-        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
-        "📍 München/Umland (+15)"
+        "🎯 Rolle: Projektmanagement, Inhalt Technisches PM (+24)",
+        "🔧 Fachgebiet: KI/Automatisierung (+2)",
+        "⛔ Fremdgebiet: IT-Infrastruktur, Softwarebranche (−20)",
+        "📍 München/Umland (+15)",
+        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
       ],
-      "fit_ko": [
-        "Studium gefordert, nicht geöffnet"
-      ],
+      "fit_ko": [],
       "fit_basis": "volltext"
     },
     {
@@ -12424,37 +12398,38 @@
     },
     {
       "source": "jobware",
-      "url": "https://www.jobware.de/job/prince-2-project-management-practitioner-version-7-064911270",
-      "title": "PRINCE2 Project Management Practitioner (Version 7)",
-      "company": "alfatraining Bildungszentrum GmbH",
-      "location": "Nürnberg, Mittelfranken (DE), Hannover (DE), Karlsruhe, Baden (DE), Bochum (DE), Frankfurt am Main (DE), München (DE), Hamburg (DE), Berlin (DE), Düsseldorf (DE), Stuttgart (DE)",
+      "url": "https://www.jobware.de/job/projektleiter-hydraulische-modelle-m-w-d-065106221",
+      "title": "Projektleiter Hydraulische Modelle (m|w|d)",
+      "company": "Björnsen Beratende Ingenieure GmbH",
+      "location": "München (DE)",
       "description": "",
       "remote": false,
       "first_seen": "2026-11-17T14:06:30.464575",
       "is_new": false,
       "score": 41,
       "score_reasons": [
-        "🎯 project management (+16)",
+        "🎯 projektleiter (+16)",
         "📍 münchen (+25)"
       ],
-      "category": "other",
+      "category": "pm",
       "alt_sources": [],
       "final_link": true,
       "verified": true,
       "verify_status": "ok",
-      "address_city": "76133 Karlsruhe",
-      "kennziffer": "10001-1000911848-S",
+      "address_city": "90518 Altdorf",
+      "kennziffer": "10001-1004008520-S",
       "jd_quelle": "seite",
-      "jd_len": 8474,
-      "fit": 31,
+      "jd_len": 5846,
+      "fit": 23,
       "fit_reasons": [
-        "🎯 Rolle: Projektmanagement, Inhalt Technisches PM (+24)",
-        "🔧 Fachgebiet: KI/Automatisierung (+2)",
-        "⛔ Fremdgebiet: IT-Infrastruktur, Softwarebranche (−20)",
-        "📍 München/Umland (+15)",
-        "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
+        "🎯 Rolle: Projektleitung (+18)",
+        "🔧 Fachgebiet: Konstruktion/CAD, KI/Automatisierung (+8)",
+        "⛔ Fremdgebiet: Bau/TGA/Immobilien (−10)",
+        "📍 München/Umland (+15)"
       ],
-      "fit_ko": [],
+      "fit_ko": [
+        "Studium gefordert, nicht geöffnet"
+      ],
       "fit_basis": "volltext"
     },
     {
@@ -13818,6 +13793,37 @@
     },
     {
       "source": "workable:animore",
+      "url": "https://apply.workable.com/j/0350AB5AFE",
+      "title": "(Senior) Robotics Engineer (F/M/D)",
+      "company": "Animore",
+      "location": "Munich, Bavaria, Germany",
+      "remote": false,
+      "description": "",
+      "first_seen": "2026-11-06T20:22:17.819834",
+      "is_new": false,
+      "score": 41,
+      "score_reasons": [
+        "🎯 robotics (+16)",
+        "📍 munich (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok-spa",
+      "jd_len": 44,
+      "fit": 31,
+      "fit_reasons": [
+        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
+        "🔧 Fachgebiet: Robotik/Mechatronik (+12)",
+        "📍 München/Umland (+15)",
+        "ℹ️ Nur Titel lesbar, Volltext fehlt (max. 55)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "titel"
+    },
+    {
+      "source": "workable:animore",
       "url": "https://apply.workable.com/j/C2FDEE495B",
       "title": "Robotics Systems Technician (F/M/D)",
       "company": "Animore",
@@ -13848,35 +13854,38 @@
       "fit_basis": "titel"
     },
     {
-      "source": "workable:animore",
-      "url": "https://apply.workable.com/j/0350AB5AFE",
-      "title": "(Senior) Robotics Engineer (F/M/D)",
-      "company": "Animore",
-      "location": "Munich, Bavaria, Germany",
-      "remote": false,
+      "source": "ashby:proxima-fusion",
+      "url": "https://jobs.ashbyhq.com/proxima-fusion/a797ff9e-a28f-4630-91d1-5e585edc1cbb",
+      "title": "Risk and Change Manager - Alpha Delivery PMO ",
+      "company": "Proxima Fusion",
+      "location": "Munich",
       "description": "",
       "first_seen": "2026-11-06T20:22:17.819834",
       "is_new": false,
-      "score": 41,
+      "score": 37,
       "score_reasons": [
-        "🎯 robotics (+16)",
+        "🎯 pmo (+12)",
         "📍 munich (+25)"
       ],
-      "category": "auto",
+      "category": "pm",
       "alt_sources": [],
       "final_link": true,
       "verified": true,
       "verify_status": "ok-spa",
-      "jd_len": 44,
-      "fit": 31,
+      "address_city": "Munich",
+      "clean_company": "Proxima Fusion",
+      "jd_quelle": "api:ashby",
+      "jd_len": 5092,
+      "fit": 45,
       "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Robotik/Mechatronik (+12)",
-        "📍 München/Umland (+15)",
-        "ℹ️ Nur Titel lesbar, Volltext fehlt (max. 55)"
+        "🎯 Rolle: PMO/Process Excellence (+22)",
+        "🔧 Fachgebiet: Prototypen, Hardware, Engineering (EN), KI/Automatisierung (+14)",
+        "📍 München/Umland (+15)"
       ],
-      "fit_ko": [],
-      "fit_basis": "titel"
+      "fit_ko": [
+        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
+      ],
+      "fit_basis": "volltext"
     },
     {
       "source": "ashby:omegga",
@@ -13913,40 +13922,6 @@
         "🔧 Fachgebiet: Robotik/Mechatronik, MedTech-Geraete, Prototypen, Gesamtfahrzeug/Package, Hardware (+35)",
         "📍 München/Umland (+15)",
         "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [
-        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "ashby:proxima-fusion",
-      "url": "https://jobs.ashbyhq.com/proxima-fusion/a797ff9e-a28f-4630-91d1-5e585edc1cbb",
-      "title": "Risk and Change Manager - Alpha Delivery PMO ",
-      "company": "Proxima Fusion",
-      "location": "Munich",
-      "description": "",
-      "first_seen": "2026-11-06T20:22:17.819834",
-      "is_new": false,
-      "score": 37,
-      "score_reasons": [
-        "🎯 pmo (+12)",
-        "📍 munich (+25)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "address_city": "Munich",
-      "clean_company": "Proxima Fusion",
-      "jd_quelle": "api:ashby",
-      "jd_len": 5092,
-      "fit": 45,
-      "fit_reasons": [
-        "🎯 Rolle: PMO/Process Excellence (+22)",
-        "🔧 Fachgebiet: Prototypen, Hardware, Engineering (EN), KI/Automatisierung (+14)",
-        "📍 München/Umland (+15)"
       ],
       "fit_ko": [
         "Englisch C1/verhandlungssicher gefordert (Andy B2)"
@@ -14026,6 +14001,44 @@
     },
     {
       "source": "neura",
+      "url": "https://jobs.neura-robotics.com/offer/product-owner-cloud-platform-neurag/836e60fe-710b-4910-b0a7-72e702977a14",
+      "title": "Product Owner - Cloud Platform, NeuraGym (Human)",
+      "company": "NEURA Robotics",
+      "location": "Riederich",
+      "description": "",
+      "first_seen": "2026-11-06T20:22:17.819834",
+      "is_new": false,
+      "score": 28,
+      "score_reasons": [
+        "🎯 product owner (+12)",
+        "🎯 robotics (+16)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "Riederich",
+      "clean_company": "Neura Robotics",
+      "bewerbung": {
+        "status": "absage",
+        "stelle": "Concept Engineer (Growth Team, München)",
+        "datum": "2026-10-01",
+        "gleiche_stelle": false
+      },
+      "jd_quelle": "seite",
+      "jd_len": 3382,
+      "fit": 30,
+      "fit_reasons": [
+        "🎯 Rolle: Product Owner (+12)",
+        "🔧 Fachgebiet: Robotik/Mechatronik, KI/Automatisierung (+8)",
+        "📍 Stuttgart-Region, Robotik-Spur Modell B (+10, Mo–Do vor Ort, CLAUDE.md §33)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "neura",
       "url": "https://jobs.neura-robotics.com/offer/montagefacharbeiter-prototypenbau-h/7479c523-b5bf-475d-98b5-df9fd1b9be77",
       "title": "Montagefacharbeiter - Prototypenbau (Human)",
       "company": "NEURA Robotics",
@@ -14059,44 +14072,6 @@
         "🔧 Fachgebiet: Automotive/Fahrzeug, Steuergeraete/Sensorik, Robotik/Mechatronik, Prototypen, Engineering (EN) (+31)",
         "📍 Stuttgart-Region, Robotik-Spur Modell B (+10, Mo–Do vor Ort, CLAUDE.md §33)",
         "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "neura",
-      "url": "https://jobs.neura-robotics.com/offer/product-owner-cloud-platform-neurag/836e60fe-710b-4910-b0a7-72e702977a14",
-      "title": "Product Owner - Cloud Platform, NeuraGym (Human)",
-      "company": "NEURA Robotics",
-      "location": "Riederich",
-      "description": "",
-      "first_seen": "2026-11-06T20:22:17.819834",
-      "is_new": false,
-      "score": 28,
-      "score_reasons": [
-        "🎯 product owner (+12)",
-        "🎯 robotics (+16)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "Riederich",
-      "clean_company": "Neura Robotics",
-      "bewerbung": {
-        "status": "absage",
-        "stelle": "Concept Engineer (Growth Team, München)",
-        "datum": "2026-10-01",
-        "gleiche_stelle": false
-      },
-      "jd_quelle": "seite",
-      "jd_len": 3382,
-      "fit": 30,
-      "fit_reasons": [
-        "🎯 Rolle: Product Owner (+12)",
-        "🔧 Fachgebiet: Robotik/Mechatronik, KI/Automatisierung (+8)",
-        "📍 Stuttgart-Region, Robotik-Spur Modell B (+10, Mo–Do vor Ort, CLAUDE.md §33)"
       ],
       "fit_ko": [],
       "fit_basis": "volltext"
@@ -14862,37 +14837,6 @@
       "fit_basis": "beschreibung"
     },
     {
-      "source": "personio:magazino",
-      "url": "https://magazino.jobs.personio.de/job/2863474?language=de",
-      "title": "Functional Safety Manager (w/m/d)",
-      "company": "Magazino",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-10-27T17:52:45.085085",
-      "is_new": false,
-      "score": 25,
-      "score_reasons": [
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "jd_quelle": "api:personio",
-      "jd_len": 4312,
-      "fit": 30,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Automotive/Fahrzeug, Robotik/Mechatronik, Hardware, KI/Automatisierung (+17)",
-        "📍 München/Umland (+15)"
-      ],
-      "fit_ko": [
-        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
       "source": "personio:filics",
       "url": "https://filics.jobs.personio.de/job/2863517?language=de",
       "title": "Montagetechniker Mechatronik (m/w/d) für autonome Roboter",
@@ -14923,6 +14867,37 @@
         "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
       ],
       "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "personio:magazino",
+      "url": "https://magazino.jobs.personio.de/job/2863474?language=de",
+      "title": "Functional Safety Manager (w/m/d)",
+      "company": "Magazino",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-10-27T17:52:45.085085",
+      "is_new": false,
+      "score": 25,
+      "score_reasons": [
+        "📍 münchen (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok-spa",
+      "jd_quelle": "api:personio",
+      "jd_len": 4312,
+      "fit": 30,
+      "fit_reasons": [
+        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
+        "🔧 Fachgebiet: Automotive/Fahrzeug, Robotik/Mechatronik, Hardware, KI/Automatisierung (+17)",
+        "📍 München/Umland (+15)"
+      ],
+      "fit_ko": [
+        "Englisch C1/verhandlungssicher gefordert (Andy B2)"
+      ],
       "fit_basis": "volltext"
     },
     {
@@ -15154,7 +15129,7 @@
       "url": "https://encoviva.jobs.personio.de/job/2851208?language=de",
       "title": "Projektmanager Post-Merger Integration (m/w/d) Private Equity",
       "company": "encoviva",
-      "location": "München",
+      "location": "München | encoviva Holding GmbH",
       "description": "",
       "first_seen": "2026-10-23T19:00:45.373804",
       "is_new": false,
@@ -15222,45 +15197,6 @@
     },
     {
       "source": "bundesagentur",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003881248-S",
-      "title": "Projektleiter Elektronische Kampfführung (EloKa) (m/w/d)",
-      "company": "IABG Industrieanlagen Betriebs-GmbH",
-      "location": "Ottobrunn",
-      "description": "",
-      "salary": "",
-      "homeoffice": false,
-      "first_seen": "2026-10-23T12:44:39.848994",
-      "is_new": false,
-      "score": 32,
-      "score_reasons": [
-        "🎯 projektleiter (+16)",
-        "📍 ottobrunn (+16)"
-      ],
-      "category": "pm",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_street": "Einsteinstr. 20",
-      "address_city": "85521 Ottobrunn",
-      "kennziffer": "10001-1003881248-S",
-      "clean_company": "IABG Industrieanlagen Betriebs-GmbH",
-      "jd_quelle": "api:arbeitsagentur",
-      "jd_len": 3088,
-      "fit": 30,
-      "fit_reasons": [
-        "🎯 Rolle: Projektleitung (+18)",
-        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [
-        "Defense: nur ab 100.000 € (Regel 28.07.)"
-      ],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "bundesagentur",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003825285-S",
       "title": "(Senior) Projektleiter Future Combat Air Programmes (m/w/d)",
       "company": "IABG Industrieanlagen Betriebs-GmbH",
@@ -15296,6 +15232,45 @@
       "fit_ko": [
         "Defense: nur ab 100.000 € (Regel 28.07.)",
         "Englisch C1/verhandlungssicher gefordert (Andy B2)"
+      ],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "bundesagentur",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003881248-S",
+      "title": "Projektleiter Elektronische Kampfführung (EloKa) (m/w/d)",
+      "company": "IABG Industrieanlagen Betriebs-GmbH",
+      "location": "Ottobrunn",
+      "description": "",
+      "salary": "",
+      "homeoffice": false,
+      "first_seen": "2026-10-23T12:44:39.848994",
+      "is_new": false,
+      "score": 32,
+      "score_reasons": [
+        "🎯 projektleiter (+16)",
+        "📍 ottobrunn (+16)"
+      ],
+      "category": "pm",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_street": "Einsteinstr. 20",
+      "address_city": "85521 Ottobrunn",
+      "kennziffer": "10001-1003881248-S",
+      "clean_company": "IABG Industrieanlagen Betriebs-GmbH",
+      "jd_quelle": "api:arbeitsagentur",
+      "jd_len": 3088,
+      "fit": 30,
+      "fit_reasons": [
+        "🎯 Rolle: Projektleitung (+18)",
+        "🔧 Fachgebiet: keine Automotive-/Hardware-/Robotik-Signale (+0)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+      ],
+      "fit_ko": [
+        "Defense: nur ab 100.000 € (Regel 28.07.)"
       ],
       "fit_basis": "volltext"
     },
@@ -15836,44 +15811,6 @@
     },
     {
       "source": "ashby:robco",
-      "url": "https://jobs.ashbyhq.com/robco/9cbaf2d0-c71e-4581-9fc0-f51db130fdca",
-      "title": "Accountant (m/f/d)",
-      "company": "RobCo",
-      "location": "Munich",
-      "description": "",
-      "first_seen": "2026-09-26T11:12:03.613418",
-      "is_new": false,
-      "score": 25,
-      "score_reasons": [
-        "📍 munich (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok-spa",
-      "address_city": "Munich",
-      "clean_company": "RobCo",
-      "bewerbung": {
-        "status": "absage",
-        "stelle": "Senior Mechanical Engineer - Robotics",
-        "datum": "2026-09-14",
-        "gleiche_stelle": false
-      },
-      "jd_quelle": "api:ashby",
-      "jd_len": 5166,
-      "fit": 38,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Robotik/Mechatronik, Hardware, Präzisions-/Messtechnik, KI/Automatisierung (+15)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "ashby:robco",
       "url": "https://jobs.ashbyhq.com/robco/938f5b25-dc2d-469d-af17-9a38ccdcca08",
       "title": "Senior Solution Development Engineer (m/f/d)",
       "company": "RobCo",
@@ -15904,6 +15841,44 @@
       "fit_reasons": [
         "🎯 Rolle: Entwicklung/Konstruktion (+16)",
         "🔧 Fachgebiet: Robotik/Mechatronik, Prototypen, Gesamtfahrzeug/Package, Hardware, Maschinenbau (+29)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "ashby:robco",
+      "url": "https://jobs.ashbyhq.com/robco/9cbaf2d0-c71e-4581-9fc0-f51db130fdca",
+      "title": "Accountant (m/f/d)",
+      "company": "RobCo",
+      "location": "Munich",
+      "description": "",
+      "first_seen": "2026-09-26T11:12:03.613418",
+      "is_new": false,
+      "score": 25,
+      "score_reasons": [
+        "📍 munich (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok-spa",
+      "address_city": "Munich",
+      "clean_company": "RobCo",
+      "bewerbung": {
+        "status": "absage",
+        "stelle": "Senior Mechanical Engineer - Robotics",
+        "datum": "2026-09-14",
+        "gleiche_stelle": false
+      },
+      "jd_quelle": "api:ashby",
+      "jd_len": 5166,
+      "fit": 38,
+      "fit_reasons": [
+        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
+        "🔧 Fachgebiet: Robotik/Mechatronik, Hardware, Präzisions-/Messtechnik, KI/Automatisierung (+15)",
         "📍 München/Umland (+15)",
         "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
       ],
@@ -16025,43 +16000,6 @@
     },
     {
       "source": "silver-atena",
-      "url": "https://karriere.silver-atena.de/stellenangebote/berufseinsteiger/ingenieur-entwicklung-elektronik-a33bcfd8-b8e6-4083-95d6-95e583ff1b85",
-      "title": "Ingenieur Entwicklung Elektronik (m/w/d)",
-      "company": "Silver Atena",
-      "location": "München",
-      "description": "",
-      "first_seen": "2026-09-23T11:52:58.280886",
-      "is_new": false,
-      "score": 25,
-      "score_reasons": [
-        "📍 münchen (+25)"
-      ],
-      "category": "auto",
-      "alt_sources": [],
-      "final_link": true,
-      "verified": true,
-      "verify_status": "ok",
-      "address_city": "80995 München",
-      "bewerbung": {
-        "status": "absage",
-        "stelle": "Technischer Projektleiter Elektronikentwicklung e-Mobility",
-        "datum": "2026-07",
-        "gleiche_stelle": true
-      },
-      "jd_quelle": "seite",
-      "jd_len": 1834,
-      "fit": 46,
-      "fit_reasons": [
-        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
-        "🔧 Fachgebiet: Automotive/Fahrzeug, Steuergeraete/Sensorik, Serie/Industrialisierung, Hardware, Präzisions-/Messtechnik (+23)",
-        "📍 München/Umland (+15)",
-        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
-      ],
-      "fit_ko": [],
-      "fit_basis": "volltext"
-    },
-    {
-      "source": "silver-atena",
       "url": "https://karriere.silver-atena.de/stellenangebote/berufseinsteiger/elektroniker-hardwareentwicklung-b62ddd8e-ae16-4d69-8438-7d8ac5357363",
       "title": "Elektroniker Hardwareentwicklung (m/w/d)",
       "company": "Silver Atena",
@@ -16130,6 +16068,43 @@
         "🔧 Fachgebiet: Automotive/Fahrzeug, Steuergeraete/Sensorik, Robotik/Mechatronik, Serie/Industrialisierung, Präzisions-/Messtechnik (+26)",
         "📍 München/Umland (+15)",
         "🚪 Techniker/Ausbildung ausdrücklich zugelassen (+10)"
+      ],
+      "fit_ko": [],
+      "fit_basis": "volltext"
+    },
+    {
+      "source": "silver-atena",
+      "url": "https://karriere.silver-atena.de/stellenangebote/berufseinsteiger/ingenieur-entwicklung-elektronik-a33bcfd8-b8e6-4083-95d6-95e583ff1b85",
+      "title": "Ingenieur Entwicklung Elektronik (m/w/d)",
+      "company": "Silver Atena",
+      "location": "München",
+      "description": "",
+      "first_seen": "2026-09-23T11:52:58.280886",
+      "is_new": false,
+      "score": 25,
+      "score_reasons": [
+        "📍 münchen (+25)"
+      ],
+      "category": "auto",
+      "alt_sources": [],
+      "final_link": true,
+      "verified": true,
+      "verify_status": "ok",
+      "address_city": "80995 München",
+      "bewerbung": {
+        "status": "absage",
+        "stelle": "Technischer Projektleiter Elektronikentwicklung e-Mobility",
+        "datum": "2026-07",
+        "gleiche_stelle": true
+      },
+      "jd_quelle": "seite",
+      "jd_len": 1834,
+      "fit": 46,
+      "fit_reasons": [
+        "🎯 Rolle: kein PM-/Entwicklungskern im Titel (+4)",
+        "🔧 Fachgebiet: Automotive/Fahrzeug, Steuergeraete/Sensorik, Serie/Industrialisierung, Hardware, Präzisions-/Messtechnik (+23)",
+        "📍 München/Umland (+15)",
+        "🚪 Studium „oder vergleichbar“, Techniker nicht genannt: vor der Bewerbung nachfragen (+4)"
       ],
       "fit_ko": [],
       "fit_basis": "volltext"
@@ -16216,7 +16191,7 @@
       "url": "https://encoviva.jobs.personio.de/job/2619407?language=de",
       "title": "Senior Projektmanager (m/w/d)",
       "company": "encoviva",
-      "location": "München",
+      "location": "München | W+S Real Estate Services GmbH",
       "description": "",
       "first_seen": "2026-07-15T10:18:42.111790",
       "is_new": false,
@@ -16231,8 +16206,7 @@
       "final_link": true,
       "verified": true,
       "verify_status": "ok-spa",
-      "address_street": "Löwengrube 18",
-      "address_city": "80333 München",
+      "address_city": "80331 München",
       "clean_company": "encoviva",
       "jd_quelle": "api:personio",
       "jd_len": 3906,
